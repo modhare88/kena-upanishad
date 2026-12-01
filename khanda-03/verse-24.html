@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kena 3.11 — The Yakṣa Parable — The Gods Humbled: “अथ इन्द्रमब्रुवन् मघवन्नेतद्विजानीहि किमेतद्यक्षमिति । तथेति । तदभ्यद्रवत् । तस्मात्तिरोदधे ॥ ३.११॥” — English and Marathi translation, word-by-word analysis and commentary. Kena Upaniṣad Study.">
+<title>Kena 3.11 — The Yakṣa Parable — The Gods Humbled</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kena Upaniṣad Study</span><span class="bl-mr lang-mr">केन उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kena</span><span class="bl-mr lang-mr">केन</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">The Yakṣa Parable — The Gods Humbled</span><span class="bl-mr lang-mr">यक्षाची कथा — देवांचा गर्वहरण</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 3.11</span><span class="bl-mr lang-mr">मंत्र 3.11</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 3.11</span><span class="bl-mr lang-mr">मंत्र 3.11</span></h1>
+<p class="meta"><span class="bl-en lang-en">Khaṇḍa 3: The Yakṣa Parable — The Gods Humbled · यक्षोपाख्यानम् · Mantra 24 of 34</span><span class="bl-mr lang-mr">खण्ड 3: यक्षाची कथा — देवांचा गर्वहरण · यक्षोपाख्यानम् · मंत्र 24 / 34</span></p>
+<p class="chandas"><span class="bl-en lang-en">Form · gadya (prose) · Prose (gadya) — Brāhmaṇa-style narrative</span><span class="bl-mr lang-mr">रूप · गद्य — ब्राह्मण-शैलीतील कथन</span></p>
+<div class="speaker"><span class="deva">श्रुतिः</span> <span class="bl-en lang-en">· the Śruti (narrator)</span><span class="bl-mr lang-mr">· श्रुती (निवेदक)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">अथ इन्द्रमब्रुवन् मघवन्नेतद्विजानीहि किमेतद्यक्षमिति । तथेति । तदभ्यद्रवत् । तस्मात्तिरोदधे ॥ ३.११॥</div>
+  <div class="verse-iast">atha indram abruvan maghavann etad vijānīhi kim etad yakṣam iti. tatheti. tad abhyadravat. tasmāt tirodadhe. || 3.11 ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अथ इन्द्रम् अब्रुवन् । मघवन् एतत् विजानीहि किम् एतत् यक्षम् इति । तथा इति । तत् अभ्यद्रवत् । तस्मात् तिरोदधे ॥</div><div class="vig-iast">atha indram abruvan. maghavan etat vijānīhi kim etat yakṣam iti. tathā iti. tat abhyadravat. tasmāt tirodadhe.</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">अथ (ते) इन्द्रम् अब्रुवन् — मघवन्, एतत् विजानीहि, किम् एतत् यक्षम् — इति । (सः) तथा इति । (इन्द्रः) तत् अभ्यद्रवत् । (ब्रह्म) तस्मात् तिरोदधे ॥</div><div class="vig-iast">atha (te) indram abruvan — maghavan, etat vijānīhi, kim etat yakṣam — iti | (saḥ) tathā iti | (indraḥ) tat abhyadravat | (brahma) tasmāt tirodadhe ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Then they said to Indra: &#x27;Maghavan, discern what this yakṣa is.&#x27; &#x27;So be it,&#x27; he said, and ran toward it. It vanished from before him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मग ते इंद्राला म्हणाले: &#x27;मघवा, हे यक्ष काय आहे ते जाणून घे.&#x27; &#x27;तसे होवो,&#x27; असे म्हणून तो त्याच्याकडे धावला. ते त्याच्यासमोरून अदृश्य झाले.</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Padabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>अथ इन्द्रमब्रुवन् मघवन्नेतद्विजानीहि इत्यादि पूर्ववत् । इन्द्रः परमेश्वरो मघवान् बलवत्त्वात् । तथेति । तदभ्यद्रवत् । तस्माद् इन्द्राद् आत्म-समीपं गतात् तद् ब्रह्म तिरोदधे तिरोभूतम् । इन्द्रस्य इन्द्रत्वाभिमानोऽतितरां निराकर्त्तव्य इत्यतः संवादमात्रमपि नादाद् ब्रह्म इन्द्राय ॥ ३.११॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>&#x27;Then they said to Indra, &quot;Maghavan, discern this,&quot; and so on&#x27; — to be understood as before. Indra is the supreme Lord; he is called Maghavan, the bountiful, on account of his might. &#x27;So be it,&#x27; he said, &#x27;and ran toward it.&#x27; From Indra, who had come close to it, that Brahman vanished — it became invisible. Because Indra&#x27;s pride in his Indrahood had to be refuted most thoroughly of all, Brahman did not grant even mere conversation to Indra.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;मग ते इंद्राला म्हणाले, &quot;मघवा, हे जाणून घे&quot;&#x27; इत्यादी — पूर्वीप्रमाणेच समजावे. इंद्र हा परमेश्वर आहे; बलवान असल्यामुळे त्याला मघवा (दाता) म्हणतात. &#x27;तसे होवो,&#x27; असे म्हणून तो त्याच्याकडे धावला. स्वतःजवळ आलेल्या इंद्रासमोरून ते ब्रह्म अदृश्य झाले — तिरोभूत झाले. इंद्राच्या इंद्रत्वाच्या अभिमानाचा तर सर्वांत पूर्ण निरास व्हायला हवा होता; म्हणून ब्रह्माने इंद्राला केवळ संवाददेखील दिला नाही.</p></div></div>
+</div>
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Vākyabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>इन्द्रः आदित्यः वज्रभृद् वा अविरोधात् । इन्द्रोपसर्पणे ब्रह्म तिरोदध इत्यत्रायमभिप्रायः - ``इन्द्रः अहम्&#x27;&#x27; इत्यधिकतमोऽभिमानोऽस्य सः ``अहमग्न्यादिभिः प्राप्तं वाक्-सम्भाषण-मात्रमप्यनेन न प्राप्तोऽस्मि&#x27;&#x27; इत्यभिमानं कथं नु नाम जह्यादिति तदनुग्रहाय एवान्तर्हितं तद् ब्रह्म बभूव ॥ ११॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Indra is the sun (Āditya), or the wielder of the thunderbolt — there is no contradiction in this. As for Brahman&#x27;s disappearance when Indra drew near, the intended meaning is this: this one&#x27;s pride, &#x27;I am Indra,&#x27; was the greatest of all. How else would he ever abandon the conceit, &#x27;I have not obtained even the mere exchange of words that Agni and the others obtained&#x27;? It was purely out of grace toward him that Brahman became hidden.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>इंद्र म्हणजे आदित्य (सूर्य), किंवा वज्रधारी — यात काही विरोध नाही. इंद्र जवळ येताच ब्रह्म अदृश्य झाले, यामागचा अभिप्राय असा: &#x27;मी इंद्र आहे&#x27; हा याचा अभिमान सर्वांत मोठा होता. &#x27;अग्नी आदिकांना जे वाक्-संभाषण मिळाले ते मलादेखील मिळाले नाही&#x27; हा अभिमान तो कसा काय सोडणार? त्याच्यावर अनुग्रह करण्यासाठीच ते ब्रह्म अंतर्हित झाले.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अब्रुवन्</span>
+    <span class="word-iast">abruvan</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">imperfect, 3rd person plural of √brū (&#x27;to speak&#x27;)</span><span class="bl-mr lang-mr">√brū (''बोलणे'') चे अनद्यतन भूतकाळ, तृतीय पुरुष अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अब्रुवन्</span><span class="bl-mr lang-mr">या श्लोकात: अब्रुवन्</span></div>
+  <p class="word-meaning lang-en">they said, they spoke to him</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते म्हणाले, त्याला बोलले</p>
+  <div class="word-usage">
+    <div class="deva">देवाः इन्द्रमब्रुवन् एतद् विजानीहीति।</div>
+    <div class="usage-iast">devāḥ indram abruvan etad vijānīhīti.</div>
+    <div class="usage-meaning lang-en">The gods said to Indra: &#x27;Discern this.&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव इंद्राला म्हणाले: &#x27;हे जाणून घे.&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मघवन्</span>
+    <span class="word-iast">maghavan</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">vocative singular of maghavan ('bountiful, munificent')</span><span class="bl-mr lang-mr">maghavan ('दानशूर, उदार') चे संबोधन एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मघवन्</span><span class="bl-mr lang-mr">या श्लोकात: मघवन्</span></div>
+  <p class="word-meaning lang-en">O bountiful one (an epithet of Indra)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे दात्या (इंद्राचे विशेषण)</p>
+  <div class="word-usage">
+    <div class="deva">हे मघवन् अस्मान् रक्ष।</div>
+    <div class="usage-iast">he maghavan asmān rakṣa.</div>
+    <div class="usage-meaning lang-en">O bountiful one, protect us.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे दात्या, आमचे रक्षण कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विजानीहि</span>
+    <span class="word-iast">vijānīhi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">imperative, 2nd person singular of vi-√jñā (&#x27;to know distinctly&#x27;)</span><span class="bl-mr lang-mr">vi-√jñā (''जाणणे स्पष्टपणे'') चे आज्ञार्थ, द्वितीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विजानीहि</span><span class="bl-mr lang-mr">या श्लोकात: विजानीहि</span></div>
+  <p class="word-meaning lang-en">discern! find out! ascertain!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाणून घे! ओळख! निश्चित कर!</p>
+  <div class="word-usage">
+    <div class="deva">गुरुमुपसद्य तत्त्वं विजानीहि।</div>
+    <div class="usage-iast">gurum upasadya tattvaṃ vijānīhi.</div>
+    <div class="usage-meaning lang-en">Approach the teacher and discern the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूजवळ जाऊन तत्त्व जाणून घे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यक्ष</span>
+    <span class="word-iast">yakṣa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun, accusative singular</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: यक्षम्</span><span class="bl-mr lang-mr">या श्लोकात: यक्षम्</span></div>
+  <p class="word-meaning lang-en">a wondrous apparition, a mysterious being</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आश्चर्यकारक रूप, गूढ सत्ता</p>
+  <div class="word-usage">
+    <div class="deva">यक्षं दृष्ट्वा देवाः विस्मिताः अभवन्।</div>
+    <div class="usage-iast">yakṣaṃ dṛṣṭvā devāḥ vismitāḥ abhavan.</div>
+    <div class="usage-meaning lang-en">Seeing the yakṣa, the gods were amazed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यक्ष पाहून देव आश्चर्यचकित झाले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तथा</span>
+    <span class="word-iast">tathā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तथा</span><span class="bl-mr lang-mr">या श्लोकात: तथा</span></div>
+  <p class="word-meaning lang-en">so, thus; &#x27;so be it&#x27; (assent)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तसे, अशा प्रकारे; &#x27;तसे होवो&#x27; (संमती)</p>
+  <div class="word-usage">
+    <div class="deva">तथेति उक्त्वा स गतवान्।</div>
+    <div class="usage-iast">tatheti uktvā sa gatavān.</div>
+    <div class="usage-meaning lang-en">Saying &#x27;so be it,&#x27; he went.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;तसे होवो&#x27; असे म्हणून तो गेला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अभ्यद्रवत्</span>
+    <span class="word-iast">abhyadravat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">imperfect, 3rd person singular of abhi-√dru (&#x27;to run&#x27;)</span><span class="bl-mr lang-mr">abhi-√dru (''धावणे'') चे अनद्यतन भूतकाळ, तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अभ्यद्रवत्</span><span class="bl-mr lang-mr">या श्लोकात: अभ्यद्रवत्</span></div>
+  <p class="word-meaning lang-en">he ran toward</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो (त्याच्याकडे) धावला</p>
+  <div class="word-usage">
+    <div class="deva">शत्रुं प्रति वीरः अभ्यद्रवत्।</div>
+    <div class="usage-iast">śatruṃ prati vīraḥ abhyadravat.</div>
+    <div class="usage-meaning lang-en">The hero ran toward the enemy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वीर शत्रूकडे धावला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तिरोदधे</span>
+    <span class="word-iast">tirodadhe</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">perfect, 3rd person singular of tiras-√dhā (&#x27;to conceal&#x27;)</span><span class="bl-mr lang-mr">tiras-√dhā (''लपवणे'') चे परोक्ष भूतकाळ, तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तिरोदधे</span><span class="bl-mr lang-mr">या श्लोकात: तिरोदधे</span></div>
+  <p class="word-meaning lang-en">it vanished, became invisible</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते अदृश्य झाले</p>
+  <div class="word-usage">
+    <div class="deva">मेघेषु चन्द्रः तिरोदधे।</div>
+    <div class="usage-iast">megheṣu candraḥ tirodadhe.</div>
+    <div class="usage-meaning lang-en">The moon vanished among the clouds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चंद्र ढगांत अदृश्य झाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्मात्</span>
+    <span class="word-iast">tasmāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">ablative singular of tad</span><span class="bl-mr lang-mr">tad चे पंचमी एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तस्मात्</span><span class="bl-mr lang-mr">या श्लोकात: तस्मात्</span></div>
+  <p class="word-meaning lang-en">from him, from before him</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याच्यासमोरून, त्याच्यापासून</p>
+  <div class="word-usage">
+    <div class="deva">तस्माद् भयात् स पलायितवान्।</div>
+    <div class="usage-iast">tasmād bhayāt sa palāyitavān.</div>
+    <div class="usage-meaning lang-en">He fled from that fear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो त्या भयापासून पळाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परमेश्वर</span>
+    <span class="word-iast">parameśvara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun (parama + īśvara)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम (parama + īśvara)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: परमेश्वरः</span><span class="bl-mr lang-mr">या श्लोकात: परमेश्वरः</span></div>
+  <p class="word-meaning lang-en">the supreme Lord</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमेश्वर, सर्वोच्च ईश्वर</p>
+  <div class="word-usage">
+    <div class="deva">परमेश्वरः सर्वस्य नियन्ता अस्ति।</div>
+    <div class="usage-iast">parameśvaraḥ sarvasya niyantā asti.</div>
+    <div class="usage-meaning lang-en">The supreme Lord is the ruler of all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमेश्वर हा सर्वांचा नियंता आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अभिमान</span>
+    <span class="word-iast">abhimāna</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अभिमानः</span><span class="bl-mr lang-mr">या श्लोकात: अभिमानः</span></div>
+  <p class="word-meaning lang-en">pride, self-conceit, egoistic self-identification</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अभिमान, अहंकार</p>
+  <div class="word-usage">
+    <div class="deva">अभिमानः ज्ञानस्य शत्रुः अस्ति।</div>
+    <div class="usage-iast">abhimānaḥ jñānasya śatruḥ asti.</div>
+    <div class="usage-meaning lang-en">Pride is the enemy of knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अभिमान हा ज्ञानाचा शत्रू आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संवाद</span>
+    <span class="word-iast">saṃvāda</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: संवादमात्रम्</span><span class="bl-mr lang-mr">या श्लोकात: संवादमात्रम्</span></div>
+  <p class="word-meaning lang-en">conversation, exchange of words</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संवाद, बोलणे</p>
+  <div class="word-usage">
+    <div class="deva">गुरुशिष्ययोः संवादः श्रूयताम्।</div>
+    <div class="usage-iast">guruśiṣyayoḥ saṃvādaḥ śrūyatām.</div>
+    <div class="usage-meaning lang-en">Let the dialogue of teacher and pupil be heard.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरु-शिष्यांचा संवाद ऐकावा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निराकर्तव्य</span>
+    <span class="word-iast">nirākartavya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gerundive of nis-ā-√kṛ ('to be refuted')</span><span class="bl-mr lang-mr">nis-ā-√kṛ ('खंडन करणे') चे विध्यर्थी कृदंत</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: निराकर्त्तव्यः</span><span class="bl-mr lang-mr">या श्लोकात: निराकर्त्तव्यः</span></div>
+  <p class="word-meaning lang-en">to be refuted, to be dispelled</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निरास करावयास हवा असा</p>
+  <div class="word-usage">
+    <div class="deva">अज्ञानं ज्ञानेन निराकर्तव्यम्।</div>
+    <div class="usage-iast">ajñānaṃ jñānena nirākartavyam.</div>
+    <div class="usage-meaning lang-en">Ignorance must be dispelled by knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज्ञान ज्ञानाने दूर करावयास हवे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>When the ego claims every victory as its own, truth does not argue with it — it withdraws, leaving the claimant alone with his unanswered question. Indra&#x27;s humiliation is really his initiation: the proudest god must learn that Brahman is not one more trophy for the devas to win, but the very ground on which all their victories stand. Grace sometimes withholds itself so that longing may ripen into fitness.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अहंकार जेव्हा प्रत्येक विजय स्वतःचा म्हणून मिरवतो, तेव्हा सत्य त्याच्याशी वाद घालत नाही — ते निघून जाते, आणि दावेदाराला त्याच्या अनुत्तरित प्रश्नासह एकटे सोडते. इंद्राची मानहानी हीच त्याची दीक्षा आहे: सर्वांत गर्विष्ठ देवाने हे शिकायला हवे की ब्रह्म हे देवांनी जिंकावयाचे आणखी एक बक्षीस नाही, तर त्यांच्या सर्व विजयांचा पाया आहे. कधी कधी कृपा स्वतःला लपवते, जेणेकरून तळमळ परिपक्व होऊन पात्रता बनेल.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">A note on the pedagogy of disappearance</span><span class="bl-mr lang-mr">अदृश्य होण्याच्या अध्यापनपद्धतीविषयी टीप</span></div><div class="lang-en"><div class="trans-label">English</div><p>Brahman does not argue with Indra&#x27;s pride; it simply withdraws. The refutation here is not a counter-argument but a removal of the very stage on which the ego performs. When the yakṣa vanishes, Indra is left alone with the question — and that solitude is itself the teaching.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ब्रह्म इंद्राच्या अभिमानाशी वाद घालत नाही; ते फक्त निघून जाते. येथील निरास हा प्रतिवाद नाही, तर अहंकार ज्या रंगमंचावर नाचतो तोच रंगमंच काढून घेणे आहे. यक्ष अदृश्य होताच इंद्र प्रश्नासह एकटा उरतो — आणि ते एकटेपणच शिकवण आहे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">On 'not even mere conversation'</span><span class="bl-mr lang-mr">'साधा संवादही नव्हे' याविषयी</span></div><div class="lang-en"><div class="trans-label">English</div><p>The Padabhāṣya&#x27;s phrase is severe: Brahman would not grant Indra even saṃvādamātra, mere talk. To the proud, even dialogue would feed the conceit — &#x27;Brahman itself spoke with me!&#x27; Silence starves the ego in a way that argument never could.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पदभाष्याचे वाक्य कठोर आहे: ब्रह्माने इंद्राला संवादमात्र — केवळ बोलणे — सुद्धा दिले नाही. गर्विष्ठाला संवादसुद्धा अभिमानाचे खतपाणी ठरेल — &#x27;ब्रह्मानेच माझ्याशी बोलले!&#x27; मौन अहंकाराला अशा रीतीने उपाशी ठेवते, जे वाद कधीच करू शकत नाही.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Why Indra is tested last</span><span class="bl-mr lang-mr">इंद्राची परीक्षा सर्वात शेवटी का</span></div><div class="lang-en"><div class="trans-label">English</div><p>The devas send their best last. The greater the power, the subtler the pride it breeds, and &#x27;I am Indra&#x27; is the archetype of identity-pride — the conviction that one&#x27;s rank is one&#x27;s self. That is why his refutation must be atitarām, most thorough of all.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>देव आपल्या सर्वोत्तमाला शेवटी पाठवतात. शक्ती जितकी मोठी, तितका तिच्यातून जन्मणारा अभिमान सूक्ष्म; आणि &#x27;मी इंद्र आहे&#x27; हा अस्मिता-अभिमानाचा आदर्श आहे — आपले पद हेच आपले आत्मस्वरूप, ही धारणा. म्हणूनच त्याचा निरास सर्वांत पूर्ण — अतितरां — व्हायला हवा.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Swami Gambhirananda (translator's reading of Śaṅkara)</span><span class="bl-mr lang-mr">स्वामी गंभीरानंद (अनुवादकाचे शंकरभाष्यावरील वाचन)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Gambhirananda, following Śaṅkara closely, draws attention to the escalation in Indra&#x27;s case: Agni and Vāyu were granted an audience and a test, but from Indra Brahman simply withdraws. The reason, as Śaṅkara gives it and Gambhirananda renders it, is proportionate pedagogy — Indra&#x27;s conceit, &#x27;I am the king of the gods&#x27;, is the strongest of all, so its correction must be the most thorough, leaving him not even the satisfaction of having conversed with the yakṣa. Yet the disappearance is grace, not rejection. Indra is denied an experience he could have converted into one more credential, and is given instead an absence he must sit with. Gambhirananda&#x27;s reading thus finds the turning point of the whole parable in this empty space: what Indra does next, when there is nothing left to conquer, determines whether he will be taught.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकरांचे जवळून अनुसरण करणारे गंभीरानंद इंद्राच्या बाबतीतील चढत्या क्रमाकडे लक्ष वेधतात: अग्नी आणि वायू यांना किमान भेट आणि परीक्षा तरी मिळाली, पण इंद्रापासून ब्रह्म केवळ अंतर्धान पावते. शंकरांनी दिलेले आणि गंभीरानंदांनी भाषांतरित केलेले कारण प्रमाणबद्ध शिक्षणपद्धती आहे — &#x27;मी देवांचा राजा आहे&#x27; हा इंद्राचा अभिमान सर्वांत बलवान, म्हणून त्याची दुरुस्ती सर्वांत परिपूर्ण असली पाहिजे; यक्षाशी संवाद साधल्याचे समाधानही त्याला मिळता कामा नये. तरीही हे अंतर्धान म्हणजे कृपाच, नकार नव्हे. इंद्राला असा अनुभव नाकारला जातो ज्याचे तो आणखी एक प्रमाणपत्र बनवू शकला असता, आणि त्याऐवजी त्याला अशी अनुपस्थिती दिली जाते जिच्यासोबत त्याला बसावे लागेल. गंभीरानंदांच्या वाचनात या रिकाम्या अवकाशातच संपूर्ण कथेचा वळणबिंदू सापडतो: जिंकण्यासारखे काहीच उरलेले नसताना इंद्र पुढे काय करतो, यावरच त्याला शिकविले जाईल की नाही हे ठरते.</p></div></div>
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> <span class="bl-en lang-en">Śaṅkara notes that Brahman granted Indra not even mere conversation (saṃvāda-mātra): because his pride in being Indra was the greatest of all, his refutation had to be the most thorough — disappearance, not dialogue.</span><span class="bl-mr lang-mr">शंकर नमूद करतात की ब्रह्माने इंद्राला साधा संवादही (saṃvāda-mātra) दिला नाही: इंद्र असल्याचा त्याचा अभिमान सर्वांत मोठा होता, म्हणून त्याचे खंडनही सर्वांत पूर्ण असावे लागले — संवादाने नव्हे, अदृश्य होऊन.</span></div>
+
+<div class="pagenav"><a href="verse-23.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 3.10</span><span class="bl-mr lang-mr">मंत्र 3.10</span></div></a><a class="next" href="verse-25.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 3.12</span><span class="bl-mr lang-mr">मंत्र 3.12</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kena Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">केन उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kena-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khaṇḍa 1: Keneṣitam — By Whom? The Ear of the Ear — Kena Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kena Upaniṣad Study</span><span class="bl-mr lang-mr">केन उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kena</span><span class="bl-mr lang-mr">केन</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 1: Keneṣitam — By Whom? The Ear of the Ear</span><span class="bl-mr lang-mr">खण्ड 1: केनेषितम् — कोणाकडून? कानाचा कान</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 1: Keneṣitam — By Whom? The Ear of the Ear</span><span class="bl-mr lang-mr">खण्ड 1: केनेषितम् — कोणाकडून? कानाचा कान</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">केनेषितम्</div>
+<p class="meta"><span class="bl-en lang-en">Mantras 1.1–1.8 · The disciple's question and the Self behind every faculty · 8 mantras</span><span class="bl-mr lang-mr">मंत्र 1.1–1.8 · शिष्याचा प्रश्न आणि प्रत्येक इंद्रियामागील आत्मा · 8 मंत्र</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The Kena Upaniṣad opens not with a doctrine but with a disciple&#x27;s question — and it is a question about everything at once. In a single verse (1.1) the disciple asks four times over: by whom willed does the mind dart to its objects, by whom yoked does the foremost prāṇa proceed, by whom willed do people utter speech, and what god appoints eye and ear to their work? Śaṅkara&#x27;s sambandha-bhāṣya, his framing introduction to the whole text, insists that this is no idle curiosity: the questioner is a virakta, one who has turned away in dispassion from the impermanent aggregate of body, senses and mind — the product of karma — and who longs to know the kūṭastha, the changeless and eternal reality that stands behind that aggregate and impels it by mere will. The very wording betrays the doubt that makes the question necessary: is the impeller simply the familiar body-mind complex itself, or something independent of it?</p><p>The teacher&#x27;s answer (1.2) refuses to name one more agent inside the machine and instead points behind every faculty to its ground: that which is &#x27;the ear of the ear, the mind of the mind, the speech of speech — the breath of the breath and the eye of the eye.&#x27; Mantra 1.3 then draws the apophatic boundary — eye, speech and mind do not reach there, and what they cannot reach is &#x27;other than the known and beyond the unknown&#x27; — before mantras 1.4–1.8 unfold the answer faculty by faculty: speech (1.4), mind (1.5), eye (1.6), ear (1.7) and prāṇa (1.8). Each of these five closes with the khaṇḍa&#x27;s great refrain, tadeva brahma tvaṃ viddhi nedaṃ yad idam upāsate — &#x27;know that alone to be Brahman; not this which people worship as &quot;this&quot;&#x27; — turning every instrument the disciple asked about into a pointer to the Self that wields it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>केन उपनिषदाची सुरुवात एखाद्या सिद्धांताने होत नाही, तर शिष्याच्या प्रश्नाने होते — आणि तो प्रश्न एकाच वेळी सर्वांबाबतचा आहे. एकाच मंत्रात (1.1) शिष्य चार वेळा विचारतो: कोणाच्या इच्छेने मन आपल्या विषयांकडे झेपावते, कोणाने योजिल्यामुळे मुख्य प्राण पुढे जातो, कोणाच्या इच्छेने लोक वाणी उच्चारतात, आणि कोणता देव डोळा व कान यांना त्यांच्या कार्यात नियुक्त करतो? शंकराचार्यांचे संबंध-भाष्य — संपूर्ण ग्रंथाची त्यांची आरंभिक भूमिका — हे केवळ रिकामे कुतूहल नव्हे यावर ठाम आहे: प्रश्नकर्ता विरक्त आहे, कर्माचे फल असलेल्या शरीर, इंद्रिये आणि मन या अनित्य संघातापासून वैराग्याने विमुख झालेला, आणि त्या संघाताच्या मागे उभ्या असलेल्या व केवळ इच्छामात्रे त्याला प्रेरित करणाऱ्या कूटस्थ — निर्विकार व नित्य — सत्याला जाणण्याची तळमळ असलेला. शब्दरचनाच तो संशय उघड करते ज्यामुळे हा प्रश्न आवश्यक होतो: प्रेरक म्हणजे केवळ तो परिचित देह-मन संघातच आहे, की त्याहून स्वतंत्र काहीतरी आहे?</p><p>गुरूंचे उत्तर (1.2) यंत्राच्या आत आणखी एका कर्त्याचे नाव घेण्यास नकार देते आणि त्याऐवजी प्रत्येक इंद्रियाच्या मागे त्याच्या अधिष्ठानाकडे बोट दाखवते: जे ‘कानाचा कान, मनाचे मन, वाणीची वाणी — प्राणाचा प्राण आणि डोळ्याचा डोळा’ आहे. मंत्र 1.3 मग निषेधपद्धतीची सीमा रेखतो — डोळा, वाणी आणि मन तेथे पोहोचत नाहीत, आणि जे त्यांना पोहोचता येत नाही ते ‘ज्ञाताहून अन्य आणि अज्ञाताच्या पलीकडचे’ आहे — त्यानंतर मंत्र 1.4–1.8 हे उत्तर इंद्रियागणिक उलगडतात: वाणी (1.4), मन (1.5), डोळा (1.6), कान (1.7) आणि प्राण (1.8). या पाचांपैकी प्रत्येकाचा शेवट या खंडाच्या महान ध्रुवपंक्तीने होतो — तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते — ‘त्यालाच तू ब्रह्म म्हणून जाण; लोक ज्याची “हे” म्हणून उपासना करतात ते नव्हे’ — शिष्याने विचारलेल्या प्रत्येक साधनाला ते चालवणाऱ्या आत्म्याचा निर्देशक बनवून.</p></div>
+<ul class="themes lang-en"><li>Keneṣitam — &#x27;by whom willed?&#x27; The disciple&#x27;s fourfold question about mind, prāṇa, speech, eye and ear (1.1)</li><li>Śrotrasya śrotram — the Self as the ear of the ear and the mind of the mind, the ground behind every faculty (1.2)</li><li>Anyadeva tadviditāt — Brahman as other than the known and beyond the unknown; the apophatic method (1.3)</li><li>Tadeva brahma tvaṃ viddhi — the great refrain, repeated faculty by faculty from speech to prāṇa (1.4–1.8)</li><li>Nedaṃ yad idam upāsate — &#x27;not this which people worship&#x27;: upāsanā of an object versus knowledge of the Self (1.4–1.8)</li><li>Atimucya amṛtāḥ — release from identification with the instruments is itself immortality (1.2)</li></ul><ul class="themes lang-mr"><li>केनेषितम् — ‘कोणाच्या इच्छेने?’ मन, प्राण, वाणी, डोळा आणि कान यांविषयी शिष्याचा चतुर्विध प्रश्न (1.1)</li><li>श्रोत्रस्य श्रोत्रम् — प्रत्येक इंद्रियामागचे अधिष्ठान म्हणून कानाचा कान आणि मनाचे मन असलेला आत्मा (1.2)</li><li>अन्यदेव तद्विदितात् — ज्ञाताहून अन्य आणि अज्ञाताच्या पलीकडचे ब्रह्म; निषेधपद्धती (1.3)</li><li>तदेव ब्रह्म त्वं विद्धि — वाणीपासून प्राणापर्यंत इंद्रियागणिक पुन्हा येणारी महान ध्रुवपंक्ती (1.4–1.8)</li><li>नेदं यदिदमुपासते — ‘लोक ज्याची उपासना करतात ते हे नव्हे’: विषयाची उपासना विरुद्ध आत्मज्ञान (1.4–1.8)</li><li>अतिमुच्य अमृताः — साधनांशी असलेले तादात्म्य सोडणेच अमरत्व आहे (1.2)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="8"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">mantra</span><span class="bl-mr lang-mr">मंत्र</span> <input name="k" type="number" min="1" max="8" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Mantras</span><span class="bl-mr lang-mr">मंत्र</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1</span><span class="bl-mr lang-mr">मंत्र 1.1</span></span>
+  <span><span class="deva verse-first">केनेषितं पतति प्रेषितं मनः । केन प्राणः प्रथमः प्रैति युक्तः ।</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2</span><span class="bl-mr lang-mr">मंत्र 1.2</span></span>
+  <span><span class="deva verse-first">श्रोत्रस्य श्रोत्रं मनसो मनो यत् । वाचो ह वाचं स उ प्राणस्य प्राणः ।</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3</span><span class="bl-mr lang-mr">मंत्र 1.3</span></span>
+  <span><span class="deva verse-first">न तत्र चक्षुर्गच्छति । न वाग्गच्छति ।</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.4</span><span class="bl-mr lang-mr">मंत्र 1.4</span></span>
+  <span><span class="deva verse-first">यद्वाचानभ्युदितं येन वागभ्युद्यते ।</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.5</span><span class="bl-mr lang-mr">मंत्र 1.5</span></span>
+  <span><span class="deva verse-first">यन्मनसा न मनुते । येनाहुर्मनोमतम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.6</span><span class="bl-mr lang-mr">मंत्र 1.6</span></span>
+  <span><span class="deva verse-first">यच्चक्षुषा न पश्यति येन चक्षूंषि पश्यति ।</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.7</span><span class="bl-mr lang-mr">मंत्र 1.7</span></span>
+  <span><span class="deva verse-first">यच्छ्रोत्रेण न श्रृणोति । येन श्रोत्रमिदं श्रुतम् ।</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.8</span><span class="bl-mr lang-mr">मंत्र 1.8</span></span>
+  <span><span class="deva verse-first">यत्प्राणेन न प्राणिति । येन प्राणः प्रणीयते ।</span></span>
+</a>
+<div class="pagenav"><a href="../index.html"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Kena library</span><span class="bl-mr lang-mr">केन उपनिषद ग्रंथालय</span></div></a><a class="next" href="../khanda-02/index.html"><div class="lbl"><span class="bl-en lang-en">Next khaṇḍa →</span><span class="bl-mr lang-mr">पुढील खण्ड →</span></div><div><span class="bl-en lang-en">The Paradox of Knowing</span><span class="bl-mr lang-mr">जाणण्यातील विरोधाभास</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kena Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">केन उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kena-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

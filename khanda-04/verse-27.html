@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kena 4.2 — Umā Haimavatī and the Adorable: “तस्माद् वा एते देवाः अतितरामिवान्यान्देवान् यदग्निर्वायुरिन्द्रस्ते ह्येनन्नेदिष्ठं पस्पृशुः ते…” — English and Marathi translation, word-by-word analysis and commentary. Kena Upaniṣad Study.">
+<title>Kena 4.2 — Umā Haimavatī and the Adorable</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kena Upaniṣad Study</span><span class="bl-mr lang-mr">केन उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kena</span><span class="bl-mr lang-mr">केन</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Umā Haimavatī and the Adorable</span><span class="bl-mr lang-mr">उमा हैमवती आणि उपास्य तत्त्व</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 4.2</span><span class="bl-mr lang-mr">मंत्र 4.2</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 4.2</span><span class="bl-mr lang-mr">मंत्र 4.2</span></h1>
+<p class="meta"><span class="bl-en lang-en">Khaṇḍa 4: Umā Haimavatī and the Adorable · उमा हैमवती · Mantra 27 of 34</span><span class="bl-mr lang-mr">खण्ड 4: उमा हैमवती आणि उपास्य तत्त्व · उमा हैमवती · मंत्र 27 / 34</span></p>
+<p class="chandas"><span class="bl-en lang-en">Form · gadya (prose) · Prose (gadya) — Brāhmaṇa-style narrative explanation by the Śruti</span><span class="bl-mr lang-mr">रूप · गद्य — श्रुतीने केलेले ब्राह्मण-शैलीतील कथात्मक स्पष्टीकरण</span></p>
+<div class="speaker"><span class="deva">श्रुतिः</span> <span class="bl-en lang-en">· the Śruti (narrator)</span><span class="bl-mr lang-mr">· श्रुती (निवेदक)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">तस्माद् वा एते देवाः अतितरामिवान्यान्देवान् यदग्निर्वायुरिन्द्रस्ते ह्येनन्नेदिष्ठं पस्पृशुः ते ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥ ४.२॥</div>
+  <div class="verse-iast">tasmād vā ete devā atitarāmivānyāndevān yadagnirvāyurindraste hyenannediṣṭhaṃ paspṛśuḥ te hyenatprathamo vidāñcakāra brahmeti || 4.2||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">तस्मात् वा एते देवाः । अतितराम्-इव अन्यान्-देवान् । यत्-अग्निः-वायुः-इन्द्रः । हि एनत् नेदिष्ठम् पस्पृशुः ।</div><div class="vig-iast">tasmāt vā ete devāḥ | atitarām-iva anyān-devān | yad-agniḥ-vāyuḥ-indraḥ | hi enat nediṣṭham paspṛśuḥ ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">तस्मात् वा एते देवाः अन्यान् देवान् अतितराम् इव (शेरते) — यत् अग्निः वायुः इन्द्रः । ते हि एनत् (ब्रह्म) नेदिष्ठं पस्पृशुः । ते हि एनत् प्रथमः विदाञ्चकार (विदाञ्चक्रुः) — ब्रह्म इति ॥</div><div class="vig-iast">tasmāt vā ete devāḥ anyān devān atitarām iva (śerate) — yat agniḥ vāyuḥ indraḥ | te hi enat (brahma) nediṣṭhaṃ paspṛśuḥ | te hi enat prathamaḥ vidāñcakāra (vidāñcakruḥ) — brahma iti ॥</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Therefore these gods — Agni, Vāyu, and Indra — surpass the other gods exceedingly, as it were; for they touched It, Brahman, most nearly, and they were the first to know: “It is Brahman.”</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>म्हणून हे देव — अग्नि, वायू आणि इंद्र — इतर देवांपेक्षा अतिशय श्रेष्ठ आहेत, जणू काही; कारण त्यांनी ब्रह्माला अत्यंत जवळून स्पर्श केला आणि त्यांनी सर्वांत प्रथम जाणले — “ते ब्रह्म आहे.”</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Padabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>यस्माद् अग्निवाय्विन्द्रा एते देवा ब्रह्मणः संवाद-दर्शनादिना सामीप्यमुपगताः -</p><p>ब्रह्मज्ञानस्य दृष्टं फलं</p><p>तस्माद् ऐश्वर्यर्गुणैः अतितरामिव शक्ति-गुणादि-महा-भाग्यैः अन्यान् देवान् अतितरां अतिशयेन शेरते इव एते देवाः । इव शब्दोऽनर्थकोऽवधारणार्थो वा । यदग्निर्वायुरिन्द्रः ते हि देवा यस्माद् एनद् ब्रह्म नेदिष्ठम् अन्तिकतमं प्रियतमं पस्पृशुः स्पृष्टवन्तो यथोक्तैः ब्रह्मणः संवादादि-प्रकारैः । ते हि यस्माच्च हेतोः एनद् ब्रह्म प्रथमः प्रथमाः प्रधानाः सन्त इत्येतत् । विदाञ्चकार विदाञ्चक्रुः इति एतद् ब्रह्म इति ॥ ४.२॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Since these gods — Agni, Vāyu, and Indra — had drawn near to Brahman through converse, vision, and the like —</p><p>The visible fruit of the knowledge of Brahman.</p><p>Therefore these gods, by the qualities of lordship — by the great fortune of powers, excellences, and the like — surpass the other gods most exceedingly, “as it were.” The word “as it were” (iva) is either without force here or serves the sense of determination. “Since” — Agni, Vāyu, and Indra — for these gods, by the means stated above, by converse and the like with Brahman, touched It (Brahman) “most nearly” — the very nearest, the dearest — that is, made contact with It. And since they, being “the first” — the foremost — knew (vidāñcakāra, that is, vidāñcakruḥ, “they knew”) It, Brahman, as Brahman.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कारण हे देव — अग्नि, वायू आणि इंद्र — ब्रह्माशी संवाद, दर्शन इत्यादींद्वारे त्याच्या जवळ गेले होते —</p><p>ब्रह्मज्ञानाचे दृश्य फळ.</p><p>म्हणून हे देव, ऐश्वर्याच्या गुणांनी — शक्ती, गुण इत्यादी महाभाग्याने — इतर देवांपेक्षा अतिशय श्रेष्ठ आहेत, “जणू काही.” “इव” (जणू) हा शब्द येथे अर्थहीन आहे किंवा निश्चयाचा अर्थ दर्शवतो. “कारण” — अग्नि, वायू आणि इंद्र — हे देव वर सांगितलेल्या उपायांनी, म्हणजे ब्रह्माशी संवाद इत्यादी प्रकारांनी, ब्रह्माला “अत्यंत जवळून” — सर्वांत जवळचे, सर्वांत प्रिय — म्हणजे त्याचा स्पर्श केला. आणि ते “प्रथम” — प्रमुख — असल्यामुळे त्यांनी ब्रह्माला ब्रह्म म्हणून जाणले (विदाञ्चकार म्हणजे विदाञ्चक्रुः — “त्यांनी जाणले”).</p></div></div>
+</div>
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Vākyabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>यस्मादिन्द्र-विज्ञान-पूर्वकं अग्नि-वाय्विन्द्राः ते ह्येनद् नेदिष्ठं अति-समीपं ब्रह्म-विद्यया ब्रह्म प्राप्ताः सन्तः पस्पृशुः स्पृष्टवन्तः, ते हि प्रथमः प्रथमं विदाञ्चकार विदाञ्चक्रुः इत्येतत् । तस्माद् अतितरां अतीत्यान्यानतिशयेन दीप्यन्ते अन्यान् देवान् । ततोऽपि इन्द्रोऽतितरां दीप्यते, आदौ ब्रह्म-विज्ञानात् ॥ २-३॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Since Agni, Vāyu, and Indra — with Indra&#x27;s knowing coming first — having attained Brahman through the knowledge of Brahman, touched It “exceedingly near,” they “knew” — vidāñcakāra, that is, vidāñcakruḥ, “they knew” — first. Therefore they shine most exceedingly, having surpassed the other gods. And Indra shines even more exceedingly than they, because he knew Brahman first.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अग्नि, वायू आणि इंद्र — इंद्राचे ज्ञान प्रथम असल्यामुळे — ब्रह्मविद्येने ब्रह्म प्राप्त करून, त्यांनी त्याला “अत्यंत जवळून” स्पर्श केला; त्यांनी “जाणले” — विदाञ्चकार म्हणजे विदाञ्चक्रुः, “त्यांनी जाणले” — सर्वांत प्रथम. म्हणून ते इतर देवांना मागे टाकून अतिशय प्रकाशतात. आणि इंद्र त्यांच्यापेक्षाही अधिक प्रकाशतो, कारण त्याने प्रथम ब्रह्म जाणले.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्मात्</span>
+    <span class="word-iast">tasmāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (ablative of तद् used adverbially)</span><span class="bl-mr lang-mr">अव्यय (पंचमी तद् चे वापरलेले क्रियाविशेषण म्हणून)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तस्माद्</span><span class="bl-mr lang-mr">या श्लोकात: तस्माद्</span></div>
+  <p class="word-meaning lang-en">therefore, hence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून, त्यामुळे</p>
+  <div class="word-usage">
+    <div class="deva">तस्मात् ब्रह्मविद्यायां यतस्व ।</div>
+    <div class="usage-iast">tasmāt brahmavidyāyāṃ yatasva.</div>
+    <div class="usage-meaning lang-en">Therefore strive for the knowledge of Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून ब्रह्मविद्येसाठी प्रयत्न कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एते</span>
+    <span class="word-iast">ete</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun, masculine nominative plural of एतद्</span><span class="bl-mr lang-mr">एतद् चे सर्वनाम, पुल्लिंगी प्रथमा अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एते</span><span class="bl-mr lang-mr">या श्लोकात: एते</span></div>
+  <p class="word-meaning lang-en">these</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">एते देवाः ब्रह्मविदः स्मृताः ।</div>
+    <div class="usage-iast">ete devāḥ brahmavidaḥ smṛtāḥ.</div>
+    <div class="usage-meaning lang-en">These gods are remembered as knowers of Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे देव ब्रह्मज्ञानी म्हणून स्मरणात आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देवाः</span>
+    <span class="word-iast">devāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, masculine nominative plural of देव</span><span class="bl-mr lang-mr">देव चे नाम, पुल्लिंगी प्रथमा अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: देवाः</span><span class="bl-mr lang-mr">या श्लोकात: देवाः</span></div>
+  <p class="word-meaning lang-en">gods, shining ones</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव, तेजस्वी</p>
+  <div class="word-usage">
+    <div class="deva">देवाः यज्ञं रक्षन्ति ।</div>
+    <div class="usage-iast">devāḥ yajñaṃ rakṣanti.</div>
+    <div class="usage-meaning lang-en">The gods protect the sacrifice.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव यज्ञाचे रक्षण करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अतितराम्</span>
+    <span class="word-iast">atitarām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable adverb (comparative of अति)</span><span class="bl-mr lang-mr">अव्यय क्रियाविशेषण (तुलनार्थक अति चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अतितराम्</span><span class="bl-mr lang-mr">या श्लोकात: अतितराम्</span></div>
+  <p class="word-meaning lang-en">exceedingly, beyond measure</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अतिशय, अमाप</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानम् अतितरां महत् ।</div>
+    <div class="usage-iast">jñānam atitarāṃ mahat.</div>
+    <div class="usage-meaning lang-en">Knowledge is exceedingly great.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञान अतिशय महान आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इव</span>
+    <span class="word-iast">iva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle</span><span class="bl-mr lang-mr">अव्यय निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: इव</span><span class="bl-mr lang-mr">या श्लोकात: इव</span></div>
+  <p class="word-meaning lang-en">as it were, like, as if</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जणू, प्रमाणे</p>
+  <div class="word-usage">
+    <div class="deva">चन्द्रः इव मुखं शोभते ।</div>
+    <div class="usage-iast">candraḥ iva mukhaṃ śobhate.</div>
+    <div class="usage-meaning lang-en">The face shines like the moon.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चेहरा चंद्राप्रमाणे शोभतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्यान्</span>
+    <span class="word-iast">anyān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective/pronoun, masculine accusative plural of अन्य</span><span class="bl-mr lang-mr">अन्य चे विशेषण/सर्वनाम, पुल्लिंगी द्वितीया अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अन्यान्</span><span class="bl-mr lang-mr">या श्लोकात: अन्यान्</span></div>
+  <p class="word-meaning lang-en">other (ones)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इतर</p>
+  <div class="word-usage">
+    <div class="deva">सः अन्यान् जनान् सेवते ।</div>
+    <div class="usage-iast">saḥ anyān janān sevate.</div>
+    <div class="usage-meaning lang-en">He serves other people.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो इतर लोकांची सेवा करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्निः</span>
+    <span class="word-iast">agniḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, masculine nominative singular</span><span class="bl-mr lang-mr">नाम, पुल्लिंगी प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अग्निः</span><span class="bl-mr lang-mr">या श्लोकात: अग्निः</span></div>
+  <p class="word-meaning lang-en">Agni, fire (god)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नी, अग्निदेव</p>
+  <div class="word-usage">
+    <div class="deva">अग्निः देवेषु प्रथमः उच्यते ।</div>
+    <div class="usage-iast">agniḥ deveṣu prathamaḥ ucyate.</div>
+    <div class="usage-meaning lang-en">Agni is called the first among the gods.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नीला देवांमध्ये प्रथम म्हटले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वायुः</span>
+    <span class="word-iast">vāyuḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, masculine nominative singular</span><span class="bl-mr lang-mr">नाम, पुल्लिंगी प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वायुः</span><span class="bl-mr lang-mr">या श्लोकात: वायुः</span></div>
+  <p class="word-meaning lang-en">Vāyu, wind (god)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वायू, वायुदेव</p>
+  <div class="word-usage">
+    <div class="deva">वायुः प्राणः सर्वभूतेषु ।</div>
+    <div class="usage-iast">vāyuḥ prāṇaḥ sarvabhūteṣu.</div>
+    <div class="usage-meaning lang-en">Vāyu is the breath in all beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वायू हा सर्व प्राण्यांतील प्राण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इन्द्रः</span>
+    <span class="word-iast">indraḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, masculine nominative singular</span><span class="bl-mr lang-mr">नाम, पुल्लिंगी प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: इन्द्रः</span><span class="bl-mr lang-mr">या श्लोकात: इन्द्रः</span></div>
+  <p class="word-meaning lang-en">Indra, king of the gods</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्र, देवराज</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रः देवराजः इति प्रसिद्धः ।</div>
+    <div class="usage-iast">indraḥ devarājaḥ iti prasiddhaḥ.</div>
+    <div class="usage-meaning lang-en">Indra is famed as the king of gods.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्र देवराज म्हणून प्रसिद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle</span><span class="bl-mr lang-mr">अव्यय निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हि</span><span class="bl-mr lang-mr">या श्लोकात: हि</span></div>
+  <p class="word-meaning lang-en">for, because, indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कारण, खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">साधुः हि सत्यं वदति ।</div>
+    <div class="usage-iast">sādhuḥ hi satyaṃ vadati.</div>
+    <div class="usage-meaning lang-en">For the good man speaks the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कारण सज्जन सत्य बोलतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एनत्</span>
+    <span class="word-iast">enat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun, neuter accusative singular of एनद् (sandhi form)</span><span class="bl-mr lang-mr">एनद् ('संधी रूप') चे सर्वनाम, नपुंसकलिंगी द्वितीया एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एनत्</span><span class="bl-mr lang-mr">या श्लोकात: एनत्</span></div>
+  <p class="word-meaning lang-en">this (It, Brahman)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे (ते ब्रह्म)</p>
+  <div class="word-usage">
+    <div class="deva">एनत् ब्रह्म नेदिष्ठं विद्धि ।</div>
+    <div class="usage-iast">enat brahma nediṣṭhaṃ viddhi.</div>
+    <div class="usage-meaning lang-en">Know this Brahman as the nearest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे ब्रह्म सर्वांत जवळचे म्हणून जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नेदिष्ठम्</span>
+    <span class="word-iast">nediṣṭham</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, neuter accusative singular, superlative of अन्तिक</span><span class="bl-mr lang-mr">अन्तिक चे विशेषण, नपुंसकलिंगी द्वितीया एकवचन, उत्तमार्थी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नेदिष्ठम्</span><span class="bl-mr lang-mr">या श्लोकात: नेदिष्ठम्</span></div>
+  <p class="word-meaning lang-en">nearest, closest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वांत जवळचे</p>
+  <div class="word-usage">
+    <div class="deva">गुरुः शिष्यस्य नेदिष्ठं मित्रम् ।</div>
+    <div class="usage-iast">guruḥ śiṣyasya nediṣṭhaṃ mitram.</div>
+    <div class="usage-meaning lang-en">The teacher is the pupil&#x27;s nearest friend.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरू हा शिष्याचा सर्वांत जवळचा मित्र आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पस्पृशुः</span>
+    <span class="word-iast">paspṛśuḥ</span>
+  </div>
+  <div><span class="word-grammar">3rd plural perfect of √स्पृश् (to touch)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पस्पृशुः</span><span class="bl-mr lang-mr">या श्लोकात: पस्पृशुः</span></div>
+  <p class="word-meaning lang-en">they touched, they made contact with</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांनी स्पर्श केला</p>
+  <div class="word-usage">
+    <div class="deva">ते ब्रह्म पस्पृशुः संवादेन ।</div>
+    <div class="usage-iast">te brahma paspṛśuḥ saṃvādena.</div>
+    <div class="usage-meaning lang-en">They touched Brahman through converse.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांनी संवादाने ब्रह्माचा स्पर्श केला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रथमः</span>
+    <span class="word-iast">prathamaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, masculine nominative singular</span><span class="bl-mr lang-mr">विशेषण, पुल्लिंगी प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: प्रथमो</span><span class="bl-mr lang-mr">या श्लोकात: प्रथमो</span></div>
+  <p class="word-meaning lang-en">first, foremost</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रथम, प्रमुख</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रः प्रथमः ब्रह्म विदाञ्चकार ।</div>
+    <div class="usage-iast">indraḥ prathamaḥ brahma vidāñcakāra.</div>
+    <div class="usage-meaning lang-en">Indra first came to know Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्राने प्रथम ब्रह्म जाणले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वा</span>
+    <span class="word-iast">vā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle (emphatic here)</span><span class="bl-mr lang-mr">अव्यय निपात (भारवाचक येथे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वा</span><span class="bl-mr lang-mr">या श्लोकात: वा</span></div>
+  <p class="word-meaning lang-en">indeed, verily</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">तस्माद् वा श्रेष्ठाः एते देवाः ।</div>
+    <div class="usage-iast">tasmād vā śreṣṭhāḥ ete devāḥ.</div>
+    <div class="usage-meaning lang-en">Therefore indeed these gods are the most excellent.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून खरोखर हे देव सर्वश्रेष्ठ आहेत.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Proximity to Brahman is the measure of glory. Agni, Vāyu, and Indra did not outshine the other gods by strength or rank, but by nearness — they drew closest to Brahman and knew It first. Śaṅkara calls this the “visible fruit” of brahmajñāna: knowledge is not a private trophy; it radiates. Their surpassing is not rivalry but radiance — those who stand nearest the light inevitably shine the brightest. And Indra shines brightest of all, because he was first to know.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ब्रह्माचे सान्निध्य हेच महिमेचे माप आहे. अग्नि, वायू आणि इंद्र यांनी इतर देवांना शक्तीने किंवा पदाने मागे टाकले नाही, तर जवळिकेने — ते ब्रह्माच्या सर्वांत जवळ गेले आणि त्यांनी त्याला प्रथम जाणले. शंकराचार्य याला ब्रह्मज्ञानाचे “दृष्ट फळ” म्हणतात: ज्ञान हे खासगी बक्षीस नसते; ते प्रकाशते. त्यांचे श्रेष्ठत्व हे स्पर्धा नसून तेज आहे — प्रकाशाच्या सर्वांत जवळ उभे राहणारे अपरिहार्यपणे सर्वांत तेजस्वी दिसतात. आणि इंद्र सर्वांत अधिक प्रकाशतो, कारण त्याने प्रथम जाणले.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Ānandagiri&#x27;s Ṭīkā</span><span class="bl-mr lang-mr">आनंदगिरींची टीका</span></div><div class="lang-en"><div class="trans-label">English</div><p>The Ṭīkā draws out the logic: excellence follows nearness. Agni, Vāyu, and Indra are praised not for rank but for proximity — sāmīpya earned through saṃvāda, darśana, and the like. The “visible fruit” (dṛṣṭa phala) of brahmajñāna is therefore public: one who has touched Brahman cannot help but shine, and the shining is the proof. The iva (“as it were”) guards the statement — their surpassing is not a conquest over the other gods but the natural overflow of nearness.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टीका तर्क उलगडते: श्रेष्ठत्व हे जवळिकेचे अनुसरण करते. अग्नि, वायू आणि इंद्र यांची स्तुती पदासाठी नव्हे, तर सान्निध्यासाठी आहे — संवाद, दर्शन इत्यादींद्वारे मिळवलेले सामीप्य. म्हणून ब्रह्मज्ञानाचे “दृष्ट फळ” हे सार्वजनिक आहे: ज्याने ब्रह्माचा स्पर्श केला आहे तो प्रकाशल्याशिवाय राहूच शकत नाही, आणि ते प्रकाशन हाच पुरावा आहे. “इव” (“जणू”) हे वाक्याचे रक्षण करते — त्यांचे श्रेष्ठत्व हे इतर देवांवरचा विजय नसून जवळिकेचा नैसर्गिक ओघ आहे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Advaita-vedānta reading</span><span class="bl-mr lang-mr">अद्वैत-वेदान्त वाचन</span></div><div class="lang-en"><div class="trans-label">English</div><p>Read inwardly, the three gods are the three powers of the seeker: Agni the illumining intellect, Vāyu the vital energy, Indra the ruling will. All three must “touch Brahman most nearly” — intellect through inquiry, energy through discipline, will through surrender — and only then does the whole person outshine its former, scattered state. The order matters: first the nearest touch, then the shining. Radiance is never the goal; it is the by-product.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आंतरिक दृष्टीने पाहिले तर तीन देव हे साधकाच्या तीन शक्ती आहेत: अग्नी — प्रकाशणारी बुद्धी, वायू — प्राणशक्ती, इंद्र — शासन करणारी इच्छाशक्ती. तिन्हींनी ब्रह्माला “अत्यंत जवळून स्पर्श” केलाच पाहिजे — बुद्धीने चौकशीद्वारे, शक्तीने शिस्तीद्वारे, इच्छेने समर्पणाद्वारे — आणि तेव्हाच संपूर्ण व्यक्ती आपल्या पूर्वीच्या विखुरलेल्या अवस्थेपेक्षा तेजस्वी दिसते. क्रम महत्त्वाचा आहे: प्रथम जवळचा स्पर्श, मग प्रकाशन. तेज हे कधीच ध्येय नसते; ते उपउत्पादन असते.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sādhana perspective</span><span class="bl-mr lang-mr">साधनेचा दृष्टिकोन</span></div><div class="lang-en"><div class="trans-label">English</div><p>The practitioner is given a ladder here: draw near, and distinction follows. Nearness is built by the “and the like” — conversation (study, satsanga), vision (darśana, the direct beholding of truth in meditation), and whatever else brings the mind into contact with Brahman. Do not chase excellence; chase proximity. “Prathama” — being first — belongs to whoever knows first, not to whoever strives loudest.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>साधकाला येथे एक शिडी दिली आहे: जवळ जा, आणि श्रेष्ठत्व आपोआप येते. जवळीक “इत्यादींनी” घडते — संवाद (अध्ययन, सत्संग), दर्शन (ध्यानात सत्याचे प्रत्यक्ष दर्शन), आणि मनाला ब्रह्माच्या संपर्कात आणणारे जे काही असेल ते. श्रेष्ठत्वाचा पाठलाग करू नका; सान्निध्याचा पाठलाग करा. “प्रथम” — प्रथम असणे — हे त्याचेच असते जो प्रथम जाणतो, जो सर्वांत जोरात प्रयत्न करतो त्याचे नव्हे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Ānandagiri&#x27;s Ṭīkā on Śaṅkara</span><span class="bl-mr lang-mr">आनन्दगिरि&#x27;स टीका ओन शङ्कर</span></div><div class="lang-en"><div class="trans-label">English</div><p>Ānandagiri, glossing Śaṅkara, stresses the careful qualifiers in this verse. The gods are said to surpass the others only &#x27;as it were&#x27; (iva), because in truth there is no rivalry in Brahman; their eminence is relative, measured solely by nearness of contact. He explains nediṣṭha not as physical closeness but as approach through converse, sight and knowledge — the modes by which Agni, Vāyu and Indra actually met the Yakṣa. &#x27;First&#x27; (prathama) likewise means foremost in knowing, not earliest in rank. Excellence, on this gloss, is an effect that follows knowledge as light follows proximity to its source, and is never an independent possession.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्यांवर भाष्य करताना आनंदगिरी या मंत्रातील काळजीपूर्वक वापरलेल्या विशेषणांवर भर देतात. देव इतरांपेक्षा श्रेष्ठ आहेत असे केवळ &#x27;जणू&#x27; (इव) म्हटले आहे, कारण खरे तर ब्रह्मात स्पर्धा नाही; त्यांचे श्रेष्ठत्व सापेक्ष आहे, केवळ संपर्काच्या जवळिकेने मोजलेले. ते नेदिष्ठ म्हणजे शारीरिक जवळीक नव्हे, तर संवाद, दर्शन आणि ज्ञान यांद्वारे झालेला संपर्क असे स्पष्ट करतात — ज्या प्रकारांनी अग्नि, वायू आणि इंद्र खरोखर यक्षाला भेटले. &#x27;प्रथम&#x27; याचाही अर्थ पदाने सर्वांत आधी नव्हे, तर जाणण्यात अग्रगण्य. या टीकेनुसार श्रेष्ठत्व हा ज्ञानाचा परिणाम आहे, जसा प्रकाश स्रोताच्या जवळिकेनुसार असतो, आणि तो कधीच स्वतंत्र मालमत्ता नसतो.</p></div></div>
+
+
+<div class="pagenav"><a href="verse-26.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 4.1</span><span class="bl-mr lang-mr">मंत्र 4.1</span></div></a><a class="next" href="verse-28.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 4.3</span><span class="bl-mr lang-mr">मंत्र 4.3</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kena Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">केन उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kena-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khaṇḍa 4: Umā Haimavatī and the Adorable — Kena Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kena Upaniṣad Study</span><span class="bl-mr lang-mr">केन उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kena</span><span class="bl-mr lang-mr">केन</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 4: Umā Haimavatī and the Adorable</span><span class="bl-mr lang-mr">खण्ड 4: उमा हैमवती आणि उपास्य तत्त्व</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 4: Umā Haimavatī and the Adorable</span><span class="bl-mr lang-mr">खण्ड 4: उमा हैमवती आणि उपास्य तत्त्व</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">उमा हैमवती</div>
+<p class="meta"><span class="bl-en lang-en">Mantras 4.1–4.9 · Umā reveals Brahman; the teaching of tadvanam, the lightning-flash, and the foundations — tapas, restraint and action · 9 mantras</span><span class="bl-mr lang-mr">मंत्र 4.1–4.9 · उमा ब्रह्म प्रकट करते; तद्वनाचा उपदेश, विजेचा लखलखाट आणि आधार — तप, दम आणि कर्म · 9 मंत्र</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The fourth khaṇḍa opens with disclosure. Umā Haimavatī — in Śaṅkara&#x27;s reading vidyā herself, knowledge personified — answers Indra with a single word: &#x27;brahma&#x27; (4.1). The victory over the asuras, she tells him, was Brahman&#x27;s, not the gods&#x27;; they were mere instruments, and they should grow great only in that victory. From her word alone — tato haiva — Indra knew. The Śruti then draws the consequence: Agni, Vāyu and Indra surpass the other gods because they touched Brahman most nearly (nediṣṭha) and knew It first (4.2), and Indra surpasses even them because he was first of all to know (4.3).</p><p>What follows is instruction in how such a Brahman is to be indicated and meditated upon. The ādeśa, the figurative pointing-out, comes first in its adhidaiva form — Brahman flashing like lightning, vanishing like a blink (4.4) — and then in its adhyātma form, in the mind that seems to go toward It, remembers It constantly, and holds It in firm resolve (4.5). Brahman is then given the tender name by which it is to be worshipped, tadvanam, &#x27;the Adorable&#x27; (4.6), and when the disciple asks once more for the Upaniṣad, the teacher confirms that the brāhmī upaniṣad has already been told (4.7). Its foundation (pratiṣṭhā) is tapas, dama and karma, the Vedas with all their limbs its support, and truth its abode (4.8); the closing phala-śruti promises that whoever knows this, sin struck away, stands firm in the endless, greatest heaven (4.9).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चौथा खंड प्रकटीकरणाने सुरू होतो. उमा हैमवती — शंकराचार्यांच्या अर्थनिर्णयात स्वतः विद्या, मूर्तिमंत ज्ञान — इंद्राला एकाच शब्दात उत्तर देते: ‘ब्रह्म’ (4.1). असुरांवरील विजय, ती त्याला सांगते, ब्रह्माचा होता, देवांचा नव्हे; ते केवळ निमित्तमात्र होते, आणि त्यांनी केवळ त्या विजयातच मोठे व्हावे. केवळ तिच्या शब्दावरूनच — ततो हैव — इंद्राला कळले. त्यानंतर श्रुती निष्कर्ष काढते: अग्नि, वायू आणि इंद्र इतर देवांना मागे टाकतात कारण त्यांनी ब्रह्माला सर्वांत जवळून स्पर्श केला (नेदिष्ठ) आणि ते प्रथम जाणले (4.2), आणि इंद्र त्यांनाही मागे टाकतो कारण तो सर्वांत प्रथम जाणणारा होता (4.3).</p><p>यानंतर असे ब्रह्म कसे निर्देशित करायचे आणि त्याचे ध्यान कसे करायचे याचा उपदेश येतो. आदेश — लाक्षणिक निर्देश — प्रथम अधिदैव रूपात येतो — विजेप्रमाणे झळकणारे आणि डोळ्याच्या पापणीच्या झपाट्याप्रमाणे नाहीसे होणारे ब्रह्म (4.4) — आणि मग अध्यात्म रूपात, त्याच्याकडे जणू जाणाऱ्या, त्याचे नित्य स्मरण करणाऱ्या आणि दृढ संकल्पाने ते धरून ठेवणाऱ्या मनात (4.5). त्यानंतर ब्रह्माला ज्या नावाने त्याची उपासना करावी असे ते कोमल नाव दिले जाते — तद्वनम्, ‘पूजनीय’ (4.6) — आणि शिष्य पुन्हा एकदा उपनिषदाबद्दल विचारतो तेव्हा गुरू निश्चित करतात की ब्राह्मी उपनिषद् आधीच सांगितली गेली आहे (4.7). तिचा पाया (प्रतिष्ठा) म्हणजे तप, दम आणि कर्म; सर्व अंगांसहित वेद तिचा आधार, आणि सत्य तिचे निवासस्थान (4.8); शेवटची फलश्रुती आश्वासन देते की जो हे जाणतो तो, पाप नष्ट होऊन, अनंत, सर्वश्रेष्ठ स्वर्गात दृढपणे स्थित होतो (4.9).</p></div>
+<ul class="themes lang-en"><li>Umā as vidyā personified: Indra knows Brahman only from her word — tato haiva (4.1)</li><li>Nearness as greatness: Agni, Vāyu and Indra surpass others by touching Brahman most nearly and knowing first (4.2–4.3)</li><li>The ādeśa: Brahman indicated by the lightning-flash and the blink, adhidaiva (4.4), and by the mind&#x27;s reaching and constant remembrance, adhyātma (4.5)</li><li>Tadvanam — Brahman as &#x27;the Adorable&#x27;, to be worshipped under that name; its knower is loved by all beings (4.6)</li><li>The foundations of the teaching: tapas, dama and karma as pratiṣṭhā, the Vedas as its limbs, truth as its abode (4.8)</li><li>Phala-śruti: sin struck away, the knower stands firm in the endless, greatest heaven (4.9)</li></ul><ul class="themes lang-mr"><li>मूर्तिमंत विद्या म्हणून उमा: इंद्र ब्रह्म केवळ तिच्या शब्दावरून जाणतो — ततो हैव (4.1)</li><li>महिमा म्हणजे सान्निध्य: अग्नि, वायू आणि इंद्र ब्रह्माला सर्वांत जवळून स्पर्श करून आणि प्रथम जाणून इतरांना मागे टाकतात (4.2–4.3)</li><li>आदेश: ब्रह्म विजेच्या झळाळीने व पापणीच्या झपाट्याने निर्देशित — अधिदैव (4.4), आणि मनाच्या पोहोचण्याने व नित्य स्मरणाने — अध्यात्म (4.5)</li><li>तद्वनम् — ‘पूजनीय’ म्हणून ब्रह्म, त्या नावाने उपासनीय; त्याचा ज्ञाता सर्व भूतांना प्रिय असतो (4.6)</li><li>शिकवणीचा पाया: तप, दम आणि कर्म हे प्रतिष्ठा, वेद तिची अंगे, सत्य तिचे निवासस्थान (4.8)</li><li>फलश्रुती: पाप नष्ट होऊन ज्ञाता अनंत, सर्वश्रेष्ठ स्वर्गात दृढपणे स्थित राहतो (4.9)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="34"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">mantra</span><span class="bl-mr lang-mr">मंत्र</span> <input name="k" type="number" min="1" max="34" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Mantras</span><span class="bl-mr lang-mr">मंत्र</span></h2>
+
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 4.1</span><span class="bl-mr lang-mr">मंत्र 4.1</span></span>
+  <span><span class="deva verse-first">सा ब्रह्मेति होवाच ब्रह्मणो वा एतद्विजये महीयध्वमिति । ततो हैव विदाञ्चकार ब्रह्मेति ॥ ४.१॥</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 4.2</span><span class="bl-mr lang-mr">मंत्र 4.2</span></span>
+  <span><span class="deva verse-first">तस्माद् वा एते देवाः अतितरामिवान्यान्देवान् यदग्निर्वायुरिन्द्रस्ते ह्येनन्नेदिष्ठं पस्पृशुः ते ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥ ४.२॥</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 4.3</span><span class="bl-mr lang-mr">मंत्र 4.3</span></span>
+  <span><span class="deva verse-first">तस्माद् वा इन्द्रः अतितरामिवान्यान्देवान् स ह्येनन्नेदिष्ठं पस्पर्श । स ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥ ४.३॥</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 4.4</span><span class="bl-mr lang-mr">मंत्र 4.4</span></span>
+  <span><span class="deva verse-first">तस्यैष आदेशो यदेतद्विद्युतो व्यद्युतदा३ इतीन् न्यमीमिषदा३ इत्यधिदैवतम् ॥ ४.४॥</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 4.5</span><span class="bl-mr lang-mr">मंत्र 4.5</span></span>
+  <span><span class="deva verse-first">अथाध्यात्मं यदेतद् गच्छतीव च मनोऽनेन चैतदुपस्मरत्यभीक्ष्णꣳ सङ्कल्पः ॥ ४.५॥</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 4.6</span><span class="bl-mr lang-mr">मंत्र 4.6</span></span>
+  <span><span class="deva verse-first">तद्ध तद्वनं नाम तद्वनमित्युपासितव्यं स य एतदेवं वेदाभिहैनꣳ सर्वाणि भूतानि संवाञ्छन्ति ॥ ४.६॥</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 4.7</span><span class="bl-mr lang-mr">मंत्र 4.7</span></span>
+  <span><span class="deva verse-first">उपनिषदं भो ब्रूहि इत्युक्ता त उपनिषद् ब्राह्मीं वाव त उपनिषदमब्रूमेति ॥ ४.७॥</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 4.8</span><span class="bl-mr lang-mr">मंत्र 4.8</span></span>
+  <span><span class="deva verse-first">तस्यै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि सत्यमायतनम् ॥ ४.८॥</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 4.9</span><span class="bl-mr lang-mr">मंत्र 4.9</span></span>
+  <span><span class="deva verse-first">यो वा एतामेवं वेदापहत्य पाप्मानमनन्ते स्वर्गे लोके ज्येये प्रतितिष्ठति प्रतितिष्ठति ॥ ४.९॥</span></span>
+</a>
+<div class="pagenav"><a href="../khanda-03/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous khaṇḍa</span><span class="bl-mr lang-mr">← मागील खण्ड</span></div><div><span class="bl-en lang-en">The Yakṣa Parable — The Gods Humbled</span><span class="bl-mr lang-mr">यक्षाची कथा — देवांचा गर्वहरण</span></div></a><a class="next" href="../index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Kena library</span><span class="bl-mr lang-mr">केन उपनिषद ग्रंथालय</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kena Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">केन उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kena-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kena 3.3 — The Yakṣa Parable — The Gods Humbled: “तेऽग्निमब्रुवन् जातवेद एतद्विजानीहि किमेतद्यक्षमिति । तथेति ॥ ३.३॥” — English and Marathi translation, word-by-word analysis and commentary. Kena Upaniṣad Study.">
+<title>Kena 3.3 — The Yakṣa Parable — The Gods Humbled</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kena Upaniṣad Study</span><span class="bl-mr lang-mr">केन उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kena</span><span class="bl-mr lang-mr">केन</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">The Yakṣa Parable — The Gods Humbled</span><span class="bl-mr lang-mr">यक्षाची कथा — देवांचा गर्वहरण</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 3.3</span><span class="bl-mr lang-mr">मंत्र 3.3</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 3.3</span><span class="bl-mr lang-mr">मंत्र 3.3</span></h1>
+<p class="meta"><span class="bl-en lang-en">Khaṇḍa 3: The Yakṣa Parable — The Gods Humbled · यक्षोपाख्यानम् · Mantra 16 of 34</span><span class="bl-mr lang-mr">खण्ड 3: यक्षाची कथा — देवांचा गर्वहरण · यक्षोपाख्यानम् · मंत्र 16 / 34</span></p>
+<p class="chandas"><span class="bl-en lang-en">Form · gadya (prose) · Prose (gadya) — Brāhmaṇa-style dialogue</span><span class="bl-mr lang-mr">रूप · गद्य — ब्राह्मण-शैलीतील संवाद</span></p>
+<div class="speaker"><span class="deva">देवाः</span> <span class="bl-en lang-en">· the devas (addressing Agni)</span><span class="bl-mr lang-mr">· देव (अग्नीला उद्देशून)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">तेऽग्निमब्रुवन् जातवेद एतद्विजानीहि किमेतद्यक्षमिति । तथेति ॥ ३.३॥</div>
+  <div class="verse-iast">te&#x27;gnim abruvan jātaveda etad vijānīhi kim etad yakṣam iti | tatheti || 3.3 ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">तेऽग्निम्-अब्रुवन् जातवेदः एतत्-विजानीहि किम्-एतत्-यक्षम् इति । तथा-इति ॥</div><div class="vig-iast">te-agnim-abruvan jātavedaḥ etat-vijānīhi kim-etat-yakṣam iti · tathā-iti</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">ते अग्निम् अब्रुवन् — जातवेद, एतत् विजानीहि, किम् एतत् यक्षम् — इति । (अग्निः) तथा इति ॥</div><div class="vig-iast">te agnim abruvan — jātaveda, etat vijānīhi, kim etat yakṣam — iti | (agniḥ) tathā iti ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>They said to Agni: &#x27;O Jātavedas, find out what this yakṣa is.&#x27; &#x27;So be it,&#x27; said he.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ते अग्नीला म्हणाले : &#x27;हे जातवेदा, हे यक्ष काय आहे ते शोधून काढ.&#x27; तो म्हणाला : &#x27;तसे होवो.&#x27;</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Padabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>ते तदजानन्तो देवाः सान्तर्भयाः तद्विजिज्ञासवः अग्निं अग्र-गामिनं जात-वेदसं सर्वज्ञ-कल्पं अब्रुवन् उक्तवन्तः । हे जातवेद एतद् अस्मद्-गोचरस्थं यक्षं विजानीहि विशेषतो बुध्यस्व । त्वं नः तेजस्वी । किमेतद्यक्षमिति । तथा अस्तु इति ॥ ३.३॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>The devas — not knowing what it was, inwardly fearful, yet desiring to know it — spoke to Agni, he who goes in front, Jātavedas, almost all-knowing. &#x27;O Jātavedas, discern this yakṣa that stands within our sight; know it distinctly. Thou art the most brilliant among us — find out what this yakṣa is.&#x27; &#x27;So be it,&#x27; he said.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ते काय आहे हे न ओळखणारे, मनात भयभीत झालेले, पण ते जाणून घेऊ इच्छणारे देव अग्नीला म्हणाले — जो सर्वांच्या पुढे जाणारा, जातवेदस, जवळजवळ सर्वज्ञ. &#x27;हे जातवेदा, आमच्या दृष्टीत आलेले हे यक्ष कोणते ते विशेषतः जाणून घे. तू आमच्यात सर्वात तेजस्वी आहेस — हे यक्ष काय आहे ते निश्चय कर.&#x27; तो म्हणाला : &#x27;तसे होवो.&#x27;</p></div></div>
+</div>
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Vākyabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>तद्विज्ञानायाग्निमब्रुवन् । तृणनिधानेऽयमभिप्रायः - अत्यन्त-सम्भावितयोरग्नि-मारुतयोः तृण-दहनादानाशक्त्या आत्म-सम्भावना शातिता भवेदिति ॥ ३-१०॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>They called upon Agni so that he might learn what the yakṣa was. The purpose of placing a blade of grass before them was this: that Agni and Vāyu — the two held in the highest esteem — should, through their inability even to burn or lift up a blade of grass, have their high self-regard shattered.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>त्यांनी ते यक्ष काय आहे हे अग्नीने जाणून घ्यावे म्हणून त्याला सांगितले. त्यांच्यासमोर एक तृण ठेवण्यामागचा हेतू हा होता : अत्यंत मान्यताप्राप्त असे अग्नी आणि वायू — या दोघांची स्वतःविषयीची उन्नत भावना, एका तृणालाही जाळू वा उचलू न शकल्यामुळे, तुटून जावी.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देवाः</span>
+    <span class="word-iast">devāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, masculine, nominative plural</span><span class="bl-mr lang-mr">नाम, पुल्लिंगी, प्रथमा अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: ते</span><span class="bl-mr lang-mr">या श्लोकात: ते</span></div>
+  <p class="word-meaning lang-en">the devas, the gods</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव, देवता</p>
+  <div class="word-usage">
+    <div class="deva">देवाः स्वर्गे वसन्ति।</div>
+    <div class="usage-iast">devāḥ svarge vasanti.</div>
+    <div class="usage-meaning lang-en">The gods dwell in heaven.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव स्वर्गात वास्तव्य करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्निम्</span>
+    <span class="word-iast">agnim</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, masculine, accusative singular</span><span class="bl-mr lang-mr">नाम, पुल्लिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अग्निम्</span><span class="bl-mr lang-mr">या श्लोकात: अग्निम्</span></div>
+  <p class="word-meaning lang-en">Agni, the fire-god</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नी, अग्निदेवता</p>
+  <div class="word-usage">
+    <div class="deva">अग्निं देवा आह्वयन्।</div>
+    <div class="usage-iast">agnim devā āhvayan.</div>
+    <div class="usage-meaning lang-en">The gods called upon Agni.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवांनी अग्नीला हाक मारली.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जातवेदस्</span>
+    <span class="word-iast">jātavedas</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, masculine, vocative singular</span><span class="bl-mr lang-mr">नाम, पुल्लिंगी, संबोधन एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: जातवेद</span><span class="bl-mr lang-mr">या श्लोकात: जातवेद</span></div>
+  <p class="word-meaning lang-en">&#x27;Knower of all beings&#x27; — epithet of Agni</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;सर्व प्राण्यांना जाणणारा&#x27; — अग्नीचे विशेषण</p>
+  <div class="word-usage">
+    <div class="deva">जातवेदसे स्वाहा।</div>
+    <div class="usage-iast">jātavedase svāhā.</div>
+    <div class="usage-meaning lang-en">Oblation to Jātavedas!</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जातवेदसाला स्वाहा!</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतत्</span>
+    <span class="word-iast">etat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun, neuter, accusative singular</span><span class="bl-mr lang-mr">सर्वनाम, नपुंसकलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एतत्</span><span class="bl-mr lang-mr">या श्लोकात: एतत्</span></div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">एतद् वाक्यं श्रृणु।</div>
+    <div class="usage-iast">etad vākyaṃ śṛṇu.</div>
+    <div class="usage-meaning lang-en">Hear this sentence.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे वाक्य ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विजानीहि</span>
+    <span class="word-iast">vijānīhi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, root jñā, 2nd person singular imperative</span><span class="bl-mr lang-mr">क्रियापद, धातू jñā, द्वितीय पुरुष एकवचन आज्ञार्थ</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विजानीहि</span><span class="bl-mr lang-mr">या श्लोकात: विजानीहि</span></div>
+  <p class="word-meaning lang-en">discern! know fully and distinctly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विशेषतः जाण! नीट ओळख</p>
+  <div class="word-usage">
+    <div class="deva">आत्मानं विजानीहि।</div>
+    <div class="usage-iast">ātmānaṃ vijānīhi.</div>
+    <div class="usage-meaning lang-en">Know the Self fully.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्याला नीट जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किम्</span>
+    <span class="word-iast">kim</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">interrogative pronoun, neuter</span><span class="bl-mr lang-mr">प्रश्नार्थक सर्वनाम, नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: किम्</span><span class="bl-mr lang-mr">या श्लोकात: किम्</span></div>
+  <p class="word-meaning lang-en">what?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काय?</p>
+  <div class="word-usage">
+    <div class="deva">किं करोषि त्वम्।</div>
+    <div class="usage-iast">kiṃ karoṣi tvam.</div>
+    <div class="usage-meaning lang-en">What are you doing?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू काय करतोस?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यक्ष</span>
+    <span class="word-iast">yakṣa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, neuter, accusative singular</span><span class="bl-mr lang-mr">नाम, नपुंसकलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: यक्षम्</span><span class="bl-mr lang-mr">या श्लोकात: यक्षम्</span></div>
+  <p class="word-meaning lang-en">a wondrous apparition, a venerable marvel</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अद्भुत देखावा, पूजनीय आश्चर्य</p>
+  <div class="word-usage">
+    <div class="deva">यक्षं दृष्ट्वा बिभेत्यसौ।</div>
+    <div class="usage-iast">yakṣaṃ dṛṣṭvā bibhety asau.</div>
+    <div class="usage-meaning lang-en">Seeing the apparition, he is afraid.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते देखावा पाहून तो घाबरतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तथा</span>
+    <span class="word-iast">tathā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adverb</span><span class="bl-mr lang-mr">क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तथा</span><span class="bl-mr lang-mr">या श्लोकात: तथा</span></div>
+  <p class="word-meaning lang-en">so, thus; &#x27;so be it&#x27;</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तसे, अशा प्रकारे; &#x27;तसे होवो&#x27;</p>
+  <div class="word-usage">
+    <div class="deva">तथास्तु इत्यब्रवीत्।</div>
+    <div class="usage-iast">tathāstu ity abravīt.</div>
+    <div class="usage-meaning lang-en">&#x27;So be it,&#x27; he said.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;तसे होवो,&#x27; तो म्हणाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अब्रुवन्</span>
+    <span class="word-iast">abruvan</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, root brū, 3rd person plural imperfect</span><span class="bl-mr lang-mr">क्रियापद, धातू brū, तृतीय पुरुष अनेकवचन अनद्यतन भूतकाळ</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अब्रुवन्</span><span class="bl-mr lang-mr">या श्लोकात: अब्रुवन्</span></div>
+  <p class="word-meaning lang-en">they said, they spoke</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते म्हणाले, ते बोलले</p>
+  <div class="word-usage">
+    <div class="deva">ते सत्यमब्रुवन्।</div>
+    <div class="usage-iast">te satyam abruvan.</div>
+    <div class="usage-meaning lang-en">They spoke the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते सत्य बोलले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सान्तर्भयाः</span>
+    <span class="word-iast">sāntarbhayāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, masculine, nominative plural (bhāṣya)</span><span class="bl-mr lang-mr">विशेषण, पुल्लिंगी, प्रथमा अनेकवचन (bhāṣya)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: —</span><span class="bl-mr lang-mr">या श्लोकात: —</span></div>
+  <p class="word-meaning lang-en">inwardly fearful</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनात भयभीत झालेले</p>
+  <div class="word-usage">
+    <div class="deva">सान्तर्भयाः देवाः स्थिताः।</div>
+    <div class="usage-iast">sāntarbhayāḥ devāḥ sthitāḥ.</div>
+    <div class="usage-meaning lang-en">The gods stood inwardly fearful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव मनात भयभीत उभे होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विजिज्ञासवः</span>
+    <span class="word-iast">vijijñāsavaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">desiderative adjective, masculine, nominative plural (bhāṣya)</span><span class="bl-mr lang-mr">इच्छार्थक विशेषण, पुल्लिंगी, प्रथमा अनेकवचन (bhāṣya)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: —</span><span class="bl-mr lang-mr">या श्लोकात: —</span></div>
+  <p class="word-meaning lang-en">desiring to know</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाणून घेऊ इच्छणारे</p>
+  <div class="word-usage">
+    <div class="deva">शिष्यो विजिज्ञासुरागतः।</div>
+    <div class="usage-iast">śiṣyo vijijñāsur āgataḥ.</div>
+    <div class="usage-meaning lang-en">The disciple came desiring to know.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिष्य जाणून घेण्याच्या इच्छेने आला.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The devas are afraid, so they send their brightest one ahead — a scene every seeker knows. When the Unknown appears, we too send our sharpest faculty (our intellect, our learning, our Agni) to investigate while we tremble at a safe distance. But note the quiet irony the Upaniṣad prepares: the gods seek knowledge of Brahman by delegation, and Brahman will not be known by proxy. &#x27;So be it,&#x27; says Agni — confident, brilliant, and about to be humbled. The first step toward self-knowledge is admitting that what confronts us is greater than the one we sent to face it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>देव घाबरले आहेत, म्हणून ते आपल्यातल्या सर्वात तेजस्वीला पुढे पाठवतात — हे दृश्य प्रत्येक साधकाला परिचित आहे. अज्ञात समोर आले की आपणही आपली तीक्ष्ण बुद्धी, आपले ज्ञान, आपला अग्नी पुढे पाठवतो आणि स्वतः सुरक्षित अंतरावरून थरथरतो. पण उपनिषद तयार करत असलेली सूक्ष्म विडंबना लक्षात घ्या : देव ब्रह्माचे ज्ञान प्रतिनिधीद्वारे मिळवू पाहतात, आणि ब्रह्म प्रतिनिधीने जाणता येत नाही. &#x27;तसे होवो,&#x27; अग्नी म्हणतो — आत्मविश्वासू, तेजस्वी, आणि लवकरच नम्र होणारा. आत्मज्ञानाची पहिली पायरी म्हणजे हे कबूल करणे की समोर जे उभे आहे ते आपण ज्याला सामोरे जायला पाठवले त्याहून मोठे आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Advaita-vedānta reading</span><span class="bl-mr lang-mr">अद्वैत-वेदान्त वाचन</span></div><div class="lang-en"><div class="trans-label">English</div><p>Why does the Śruti linger on the devas&#x27; fear? Because even the gods of the cosmic order are, from the standpoint of Brahman, still within saṁsāra — still capable of bhaya, still ignorant of their own ground. The yakṣa episode is not a war story but a correction of spiritual hierarchy: brilliance (Agni), swiftness (Vāyu) and majesty (Indra) all bow before the sheer That-ness which no power can seize.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रुती देवांच्या भयावर का थांबते? कारण वैश्विक व्यवस्थेचे देवही ब्रह्माच्या दृष्टीने अजून संसारातच आहेत — त्यांना अजून भय वाटते, आपल्या स्वतःच्या आधाराचे अजून अज्ञान आहे. यक्ष-प्रसंग ही युद्धकथा नसून आध्यात्मिक श्रेणीची दुरुस्ती आहे : तेज (अग्नी), वेग (वायू) आणि महिमा (इंद्र) हे सर्व त्या केवळ &#x27;त्या&#x27;-पणासमोर नमतात ज्याला कोणतीही शक्ती पकडू शकत नाही.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Śaṅkara's Padabhāṣya (note)</span><span class="bl-mr lang-mr">शंकरांचे पदभाष्य (टीप)</span></div><div class="lang-en"><div class="trans-label">English</div><p>&#x27;Almost all-knowing&#x27; (sarvajña-kalpa) is a deliberate half-praise. The devas send Agni precisely because he is the wisest among them — and the Upaniṣad will show that even the wisest among the gods cannot know Brahman as an object. Śaṅkara&#x27;s single word quietly sets up the whole drama: wisdom directed outward, however vast, meets its limit here.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;जवळजवळ सर्वज्ञ&#x27; (सर्वज्ञ-कल्प) ही जाणीवपूर्वक केलेली अर्धी स्तुती आहे. देव अग्नीला त्यांच्यातील सर्वात ज्ञानी म्हणूनच पाठवतात — आणि उपनिषद दाखवणार आहे की देवांतील सर्वात ज्ञानीही ब्रह्माला विषय म्हणून जाणू शकत नाही. शंकरांचा एकच शब्द संपूर्ण नाटकाची पायाभरणी करतो : बाहेर वळलेले ज्ञान, कितीही विशाल असले, तरी इथे त्याची मर्यादा भेटते.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sādhana perspective</span><span class="bl-mr lang-mr">साधनेचा दृष्टिकोन</span></div><div class="lang-en"><div class="trans-label">English</div><p>For the practitioner, 3.3 exposes the habit of spiritual delegation. We send our &#x27;Agni&#x27; — our reading, our teacher, our technique — to meet the ultimate while we stay back with our fear intact. The mantra quietly asks: will you let your brightest faculty walk up to the mystery itself, or only send it with instructions to report back?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>साधकासाठी 3.3 आध्यात्मिक प्रतिनिधित्वाची सवय उघड करते. आपण आपला &#x27;अग्नी&#x27; — आपले वाचन, आपले गुरू, आपली तंत्रे — परम सत्याला भेटायला पाठवतो आणि आपण स्वतः आपल्या भयासह मागे राहतो. मंत्र हळूच विचारतो : तू तुझ्या सर्वात तेजस्वी शक्तीला स्वतः रहस्यासमोर जाऊ देशील, की फक्त अहवाल आणायच्या सूचना देऊन पाठवशील?</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Swami Sivananda</span><span class="bl-mr lang-mr">स्वामी शिवानंद</span></div><div class="lang-en"><div class="trans-label">English</div><p>Sivananda draws the practical lesson directly: the gods, frightened by the unknown presence, do what devotees still do — they send forward their best faculty and stay behind. Agni is chosen because fire is the foremost of the gods, the mouth of the sacrifice and the knower of all beings, Jātavedas. Yet errands cannot replace encounter. For Sivananda the mantra quietly rebukes a merely delegated spirituality, in which books are read, discourses heard and messengers dispatched, while the self itself never steps forward to face the Unknown. Agni&#x27;s obedient &#x27;So be it&#x27; is commendable readiness, but the story will show that even the brightest faculty, sent as a substitute for one&#x27;s own surrender, returns with the honest report that it could not know. Knowledge of Brahman, Sivananda teaches, is not fetched by proxy.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शिवानंद यातून थेट व्यावहारिक धडा घेतात: अज्ञात उपस्थितीने घाबरलेले देव आजचे साधकही करतात तेच करतात — आपली सर्वोत्तम शक्ती पुढे पाठवतात आणि स्वतः मागे राहतात. अग्नीची निवड झाली कारण तो देवांमध्ये अग्रणी, यज्ञाचे मुख आणि सर्व प्राण्यांचा ज्ञाता, जातवेदस् आहे. पण काम सोपविणे म्हणजे साक्षात्कार नव्हे. शिवानंदांच्या मते हा मंत्र केवळ सोपविलेल्या अध्यात्माला — पुस्तके वाचली जातात, प्रवचने ऐकली जातात, दूत पाठविले जातात, पण स्वतः अज्ञातासमोर कधी उभे राहत नाही — शांतपणे फटकारतो. अग्नीचे आज्ञाधारक &#x27;तसेच होवो&#x27; ही स्तुत्य तत्परता आहे; पण कथा दाखवील की स्वतःच्या समर्पणाचा पर्याय म्हणून पाठविलेली तेजस्वी शक्तीसुद्धा &#x27;मला कळले नाही&#x27; या प्रामाणिक अहवालासहच परतते. शिवानंद शिकवतात की ब्रह्मज्ञान प्रतिनिधीमार्फत आणले जात नाही.</p></div></div>
+
+
+<div class="pagenav"><a href="verse-15.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 3.2</span><span class="bl-mr lang-mr">मंत्र 3.2</span></div></a><a class="next" href="verse-17.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 3.4</span><span class="bl-mr lang-mr">मंत्र 3.4</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kena Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">केन उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kena-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kena 4.8 — Umā Haimavatī and the Adorable: “तस्यै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि सत्यमायतनम् ॥ ४.८॥” — English and Marathi translation, word-by-word analysis and commentary. Kena Upaniṣad Study.">
+<title>Kena 4.8 — Umā Haimavatī and the Adorable</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kena Upaniṣad Study</span><span class="bl-mr lang-mr">केन उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kena</span><span class="bl-mr lang-mr">केन</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Umā Haimavatī and the Adorable</span><span class="bl-mr lang-mr">उमा हैमवती आणि उपास्य तत्त्व</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 4.8</span><span class="bl-mr lang-mr">मंत्र 4.8</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 4.8</span><span class="bl-mr lang-mr">मंत्र 4.8</span></h1>
+<p class="meta"><span class="bl-en lang-en">Khaṇḍa 4: Umā Haimavatī and the Adorable · उमा हैमवती · Mantra 33 of 34</span><span class="bl-mr lang-mr">खण्ड 4: उमा हैमवती आणि उपास्य तत्त्व · उमा हैमवती · मंत्र 33 / 34</span></p>
+<p class="chandas"><span class="bl-en lang-en">Form · gadya (prose) · Prose (gadya) — Brāhmaṇa-style instruction on the foundations of the vidyā</span><span class="bl-mr lang-mr">रूप · गद्य — ब्राह्मण-शैलीतील विद्येच्या आधारांचा उपदेश</span></p>
+<div class="speaker"><span class="deva">आचार्यः</span> <span class="bl-en lang-en">· the teacher</span><span class="bl-mr lang-mr">· आचार्य</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">तस्यै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि सत्यमायतनम् ॥ ४.८॥</div>
+  <div class="verse-iast">tasyai tapo damaḥ karmeti pratiṣṭhā vedāḥ sarvāṅgāni satyam āyatanam || 4.8 ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">तस्यै | तपः दमः कर्म इति | प्रतिष्ठा | वेदाः सर्वाङ्गानि | सत्यं आयतनम्</div><div class="vig-iast">tasyai | tapaḥ damaḥ karma iti | pratiṣṭhā | vedāḥ sarvāṅgāni | satyam āyatanam</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">तस्यै (उपनिषदः) तपः दमः कर्म इति प्रतिष्ठा । वेदाः सर्वाङ्गानि (प्रतिष्ठा) । सत्यम् आयतनम् ॥</div><div class="vig-iast">tasyai (upaniṣadaḥ) tapaḥ damaḥ karma iti pratiṣṭhā | vedāḥ sarvāṅgāni (pratiṣṭhā) | satyam āyatanam ॥</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>For it — austerity, self-control, and work are its foundation; the Vedas with all their limbs [are its foundation]; truth is its abode.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तिच्यासाठी — तप, दम आणि कर्म ही तिची प्रतिष्ठा (पाया) आहेत; सर्वांगांसह वेद [हाही तिचा पाया]; सत्य हे तिचे आयतन (निवासस्थान) आहे.</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Padabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>यामिमां ब्राह्मीमुपनिषदं तवाग्रेऽब्रूम तस्यै तस्या उक्ताया उपनिषदः प्राप्त्युपाय-भूतानि तप-आदीनि । तपः कायेन्द्रिय-मनसां समाधानम् । दमः उपशमः । कर्म अग्निहोत्रादि । एतैर्हि संस्कृतस्य सत्त्व-शुद्धि-द्वारा तत्त्व-ज्ञानोत्पत्तिर्दृष्टा । दृष्टा ह्यमृदित-कल्मषस्य उक्तेऽपि ब्रह्मणि, अप्रतिपत्तिर्विपरीत-प्रतिपत्तिश्च, यथेन्द्र-विरोचन-प्रभृतीनाम् । तस्मादिह वा अतीतेषु वा बहुषु जन्मान्तरेषु तप-आदिभिः कृत-सत्त्व-शुद्धेः ज्ञानं समुत्पद्यते यथा-श्रुतम् । ``यस्य देवे परा-भक्तिः यथा देवे तथा गुरौ । तस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मनः ॥ &#x27;&#x27; (श्वे. ६.२३) इति मन्त्र-वर्णात् । ``ज्ञानमुत्पद्यते पुंसां क्षयात् पापस्य कर्मणः&#x27;&#x27; (म.भा.शां. २०४.८) इति स्मृतेश्च ।
+इति-शब्दः उपलक्षणत्व-प्रदर्शनार्थः । इति एवमाद्यन्यदपि ज्ञानोत्पत्तेरुपकारकं ``अमानित्वमदम्भित्वम्&#x27;&#x27; (गी. १३.७) इत्याद्युपदर्शितं भवति । प्रतिष्ठा पादौ , पादौ इव अस्याः । तेषु हि सत्सु प्रतितिष्ठति ब्रह्म-विद्या, प्रवर्त्तते पद्भ्यां इव पुरुषः । वेदाः चत्वारः सर्वाणि च अङ्गानि शिक्षादीनि षट् । कर्म-ज्ञान-प्रकाशकत्वाद् वेदानां, तद्रक्षणार्थत्वाद् अङ्गानां, प्रतिष्ठात्वम् । अथवा प्रतिष्ठा-शब्दस्य पाद-रूपक-कल्पनार्थत्वाद् वेदाः तु इतराणि सर्वाङ्गानि शिर-आदीनि । अस्मिन् पक्षे शिक्षादीनां वेद-ग्रहणेनैव ग्रहणं कृतं प्रत्येतव्यम् । अङ्गिनि हि गृहीते अङ्गानि गृहीतान्येव भवन्ति, तदायतनत्वादङ्गानाम् । सत्यं आयतनं यत्र तिष्ठत्युपनिषत् तदायतनम् । सत्यमिति अमायिता अकौटिल्यं वाङ्-मनः-कायानाम् । तेषु ह्याश्रयति विद्या ये अमायाविनः साधवः, न आसुर-प्रकृतिषु मायाविषु । `` न येषु जिह्ममनृतं न माया च&#x27;&#x27; (प्र. १.१६) इति श्रुतेः । तस्मात् सत्यमायतनमिति कल्प्यते । तप-आदिषु एव प्रतिष्ठात्वेन प्राप्तस्य सत्यस्य पुनरायतनत्वेन ग्रहणं साधनातिशयत्व-ज्ञापनार्थम् । ``अश्वमेध-सहस्रं च सत्यं च तुलया धृतम् । अश्वमेध-सहस्राच्च सत्यमेकं विशिष्यते&#x27;&#x27; (विष्णुस्मृतिः ८) इति स्मृतेः ॥ ४.८॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>The means of attaining this brāhmī Upaniṣad, which we declared before you, are austerity and the rest.
+Austerity (tapas) is the concentration of the body, the senses, and the mind. Self-control (dama) is the quelling of the senses. Work (karman) is the agnihotra and the like.
+For it is seen that one who is refined by these attains the rise of the knowledge of truth through the purification of the mind. It is seen, indeed, that one whose stains are not worn away fails to understand, or understands perversely, even when Brahman has been taught — as in the case of Indra, Virocana, and the others.
+Therefore, either in this life or in many other past births, knowledge arises as heard, for one whose mind has been purified by austerity and the rest — by the authority of the mantra-passage, &quot;To him who has supreme devotion to God, and as to God so also to the teacher — to that great soul these declared truths shine forth&quot; (Śve. 6.23), and by the authority of the smṛti, &quot;Knowledge arises in men from the destruction of sinful karma&quot; (MBh. Śān. 204.8).
+The word &quot;iti&quot; is used to show that these are merely illustrative. Thus, by &quot;iti,&quot; such things and also other things helpful to the rise of knowledge — like &quot;humility, absence of ostentation&quot; (Gī. 13.7) — are shown to be included.
+Pratiṣṭhā means the feet; they are like the feet of this Upaniṣad. For when these stand firm, the knowledge of Brahman stands firm — it moves as a man moves with his feet.
+The Vedas are four, and all the limbs — the six beginning with pronunciation (śikṣā). The Vedas are the foundation because they reveal the knowledge of ritual works, and the limbs because they serve to preserve the Vedas.
+Or else, since the word &quot;pratiṣṭhā&quot; is meant to suggest the metaphor of the feet, the Vedas are the feet, and all the other limbs are the head and the rest. On this view, the śikṣā and the rest should be understood as taken by the taking of the Vedas themselves. For when the possessor of the limbs is taken, the limbs are thereby taken — since the limbs have it as their abode.
+Truth (satya) is the abode; that in which the Upaniṣad abides is its abode. Truth means the absence of deceit, the absence of crookedness in speech, mind, and body. For knowledge finds its resting place in those good men who are free from deceit, not in those of demoniac nature who are deceitful — according to the śruti, &quot;In whom there is no crookedness, no falsehood, and no deceit&quot; (Pra. 1.16). Therefore &quot;truth is the abode&quot; is to be so understood.
+Though truth was already included among austerity and the rest as a foundation, its mention again as the abode is to indicate its surpassing excellence as a means — according to the smṛti, &quot;A thousand horse-sacrifices and truth were weighed in the balance; truth alone outweighs a thousand horse-sacrifices&quot; (Viṣṇu-smṛti 8). 4.8</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जी ब्राह्मी उपनिषद् आम्ही तुमच्यासमोर घोषित केली, तिच्या प्राप्तीचे उपाय तप आदी आहेत.
+तप म्हणजे शरीर, इंद्रिये आणि मन यांचे समाधान. दम म्हणजे उपशम. कर्म म्हणजे अग्निहोत्र आदी.
+कारण यांनी संस्कारित झालेल्याला सत्त्वशुद्धीद्वारे तत्त्वज्ञानाची उत्पत्ती होते असे दिसते. ज्याचा कल्मष (मळ) धुऊन गेलेला नाही त्याला ब्रह्म सांगितले असूनही बोध होत नाही किंवा विपरीत बोध होतो असे दिसते — जसे इंद्र, विरोचन आदींच्या बाबतीत.
+म्हणून या जन्मात किंवा गेलेल्या अनेक जन्मांतरांत तप आदींनी सत्त्वशुद्धी झालेल्याला ऐकल्याप्रमाणे ज्ञान उत्पन्न होते — &quot;ज्याची देवावर परा भक्ती आहे, देवावर जशी तशी गुरूवरही, त्या महात्म्याला ही सांगितलेली अर्थतत्त्वे प्रकाशित होतात&quot; (श्वे. 6.23) या मंत्रवचनाच्या आधारे, आणि &quot;पापकर्माच्या क्षयाने पुरुषांना ज्ञान उत्पन्न होते&quot; (म.भा. शां. 204.8) या स्मृतीच्या आधारे.
+&quot;इति&quot; हा शब्द हे केवळ उदाहरणादाखल आहेत हे दाखवण्यासाठी आहे. अशा रीतीने &quot;इति&quot; ने यांसारखी आणि ज्ञानोत्पत्तीला उपकारक अशी इतरही गोष्टी — &quot;अमानित्व, अदंभित्व&quot; (गी. 13.7) इत्यादी — समाविष्ट असल्याचे दाखवले जाते.
+प्रतिष्ठा म्हणजे पाय; ती या उपनिषदेचे पाय आहेत. कारण हे स्थिर असता ब्रह्मविद्या प्रतिष्ठित होते — पुरुष पायांनी चालतो तशी ती प्रवर्तते.
+वेद चार आहेत, आणि सर्व अंगे — शिक्षा आदी सहा. वेद कर्मज्ञान प्रकाशित करतात म्हणून, आणि अंगे त्यांच्या रक्षणासाठी असल्याने, ते प्रतिष्ठा आहेत.
+किंवा प्रतिष्ठा शब्द पायांच्या रूपकाची कल्पना देण्यासाठी असल्याने वेद हेच पाय, आणि इतर सर्व अंगे शिर आदी. या पक्षात शिक्षादींचे ग्रहण वेदांच्या ग्रहणानेच झाले असे समजावे. कारण अंगी (अंगांचा स्वामी) घेतला असता अंगे घेतलीच जातात — कारण अंगांचे तेच आयतन आहे.
+सत्य हे आयतन; उपनिषद् ज्यात वास करते ते तिचे आयतन. सत्य म्हणजे वाणी, मन आणि काय यांची अमायिता (मायावीपणाचा अभाव) आणि अकौटिल्य (कुटिलतेचा अभाव). कारण जे अमायावी सज्जन आहेत त्यांच्यात विद्या आश्रय घेते, आसुर प्रकृतीच्या मायावी लोकांत नव्हे — &quot;ज्यांच्यात कुटिलता नाही, असत्य नाही आणि माया नाही&quot; (प्र. 1.16) या श्रुतीनुसार. म्हणून &quot;सत्य हे आयतन&quot; असे समजावे.
+तपादींतच प्रतिष्ठारूपाने आलेले सत्य पुन्हा आयतनरूपाने घेतले आहे ते साधन म्हणून त्याचे अतिशयत्व (श्रेष्ठत्व) सूचित करण्यासाठी — &quot;हजार अश्वमेध आणि सत्य तराजूत तोलले; हजार अश्वमेधांपेक्षा एकटे सत्यच श्रेष्ठ ठरते&quot; (विष्णुस्मृती 8) या स्मृतीनुसार. 4.8</p></div></div>
+</div>
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Vākyabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>तस्या वक्ष्यमाणायाः उपनिषदः तपः ब्रह्मचर्यादि, दमः उपशमः, कर्म अग्निहोत्रादि इति एतानि प्रतिष्ठा आश्रयः । एतेषु हि सत्सु ब्राह्म्युपनिषत् प्रतिष्ठिता भवति । वेदाः चत्वारः अङ्गानि च सर्वाणि । प्रतिष्ठेत्यनुवर्त्तते । ब्रह्माश्रया हि विद्या । सत्यं यथा-भूत-वचनमपीडा-करं आयतनं निवासः । सत्यवत्सु हि सर्वं यथोक्तम् आयतने इव अवस्थितम् ॥ ८॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Of that Upaniṣad which is about to be declared: austerity — celibacy and the like; self-control — the quelling of the senses; work — the agnihotra and the like — these are the foundation, the support. For when these are present, the brāhmī Upaniṣad stands firmly established.
+The Vedas are four, and all the limbs. &quot;Is the foundation&quot; is understood with them too. For knowledge has Brahman as its support.
+Truth — speech in accordance with what is, which causes no injury — is the abode, the dwelling place. For in those who are established in truth, all that has been taught stands as if in a dwelling place. 8</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्या उपनिषदेचे वर्णन पुढे येणार आहे तिच्यासाठी: तप — ब्रह्मचर्य आदी; दम — उपशम; कर्म — अग्निहोत्र आदी — ही प्रतिष्ठा, आश्रय आहेत. कारण ही असता ब्राह्मी उपनिषद् प्रतिष्ठित होते.
+वेद चार आहेत, आणि सर्व अंगे. &quot;प्रतिष्ठा आहे&quot; हे त्यांच्याबरोबरही अनुवर्तते. कारण विद्या ब्रह्माश्रय आहे.
+सत्य — जसे आहे तसे बोलणे, जे पीडा करीत नाही — हे आयतन, निवासस्थान आहे. कारण सत्यवान् लोकांत सांगितलेले सर्व आयतनात असल्याप्रमाणे स्थित असते. 8</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तपस्</span>
+    <span class="word-iast">tapas</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun, nominative singular (from √tap, &#x27;to heat, glow&#x27;)</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, प्रथमा एकवचन (√tap पासून, 'ला उष्णता, तेज')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तपः</span><span class="bl-mr lang-mr">या श्लोकात: तपः</span></div>
+  <p class="word-meaning lang-en">austerity; the disciplined concentration of body, senses, and mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तप; शरीर, इंद्रिये आणि मन यांचे शिस्तबद्ध समाधान</p>
+  <div class="word-usage">
+    <div class="deva">तपसा शुद्धचित्तो मुनिर्ब्रह्म पश्यति।</div>
+    <div class="usage-iast">tapasā śuddhacitto munir brahma paśyati.</div>
+    <div class="usage-meaning lang-en">Through austerity the sage, his mind purified, beholds Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तपाने शुद्धचित्त झालेला मुनी ब्रह्माला पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दम</span>
+    <span class="word-iast">dama</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun, nominative singular (from √dam, 'to tame, subdue')</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, प्रथमा एकवचन (√dam, 'दमन करणे, ताब्यात ठेवणे' पासून)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दमः</span><span class="bl-mr lang-mr">या श्लोकात: दमः</span></div>
+  <p class="word-meaning lang-en">self-control; the quelling and restraint of the senses</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दम; इंद्रियांचे शमन आणि संयमन</p>
+  <div class="word-usage">
+    <div class="deva">दमेन जितेन्द्रियः सुखी भवति।</div>
+    <div class="usage-iast">damena jitendriyaḥ sukhī bhavati.</div>
+    <div class="usage-meaning lang-en">Through self-control, the conqueror of the senses becomes happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दमाने जितेंद्रिय सुखी होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मन्</span>
+    <span class="word-iast">karman</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun, nominative singular (from √kṛ, &#x27;to do&#x27;)</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, प्रथमा एकवचन (√kṛ पासून, 'करणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कर्म (संधियुक्त: कर्मेति)</span><span class="bl-mr lang-mr">या श्लोकात: कर्म (संधियुक्त: कर्मेति)</span></div>
+  <p class="word-meaning lang-en">work, ritual action; here, the agnihotra and other Vedic rites</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्म, यज्ञक्रिया; येथे अग्निहोत्र आदी वैदिक विधी</p>
+  <div class="word-usage">
+    <div class="deva">कर्मणा संस्कृतः पुमान् ज्ञानाय कल्पते।</div>
+    <div class="usage-iast">karmaṇā saṃskṛtaḥ pumān jñānāya kalpate.</div>
+    <div class="usage-meaning lang-en">A man refined by ritual work becomes fit for knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्माने संस्कारित झालेला पुरुष ज्ञानासाठी योग्य होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रतिष्ठा</span>
+    <span class="word-iast">pratiṣṭhā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">feminine noun, nominative singular (from prati + √sthā)</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम, प्रथमा एकवचन (prati पासून + √sthā)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: प्रतिष्ठा</span><span class="bl-mr lang-mr">या श्लोकात: प्रतिष्ठा</span></div>
+  <p class="word-meaning lang-en">foundation, support; literally &#x27;standing firm&#x27; — like the feet on which one stands</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रतिष्ठा, पाया, आधार; शब्दशः &#x27;ठाम उभे राहणे&#x27; — ज्यावर उभे राहतो ते पाय</p>
+  <div class="word-usage">
+    <div class="deva">विद्या प्रतिष्ठां विना न तिष्ठति।</div>
+    <div class="usage-iast">vidyā pratiṣṭhāṃ vinā na tiṣṭhati.</div>
+    <div class="usage-meaning lang-en">Knowledge does not stand firm without a foundation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पायाशिवाय विद्या ठाम उभी राहत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेद</span>
+    <span class="word-iast">veda</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun, nominative plural (from √vid, &#x27;to know&#x27;)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, प्रथमा अनेकवचन (√vid पासून, 'जाणणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वेदाः</span><span class="bl-mr lang-mr">या श्लोकात: वेदाः</span></div>
+  <p class="word-meaning lang-en">the Vedas; the four — Ṛg, Yajur, Sāma, Atharva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेद; चार — ऋग्, यजुर्, साम, अथर्व</p>
+  <div class="word-usage">
+    <div class="deva">वेदाः सर्वं कर्म ज्ञानं च प्रकाशयन्ति।</div>
+    <div class="usage-iast">vedāḥ sarvaṃ karma jñānaṃ ca prakāśayanti.</div>
+    <div class="usage-meaning lang-en">The Vedas reveal all work and knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेद सर्व कर्म आणि ज्ञान प्रकाशित करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्य</span>
+    <span class="word-iast">satya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun/adjective, nominative singular (from sat, &#x27;being&#x27;)</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम/विशेषण, प्रथमा एकवचन (sat पासून, 'असणारा')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सत्यम्</span><span class="bl-mr lang-mr">या श्लोकात: सत्यम्</span></div>
+  <p class="word-meaning lang-en">truth; absence of deceit and crookedness in speech, mind, and body</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य; वाणी, मन आणि शरीर यांतील मायावीपणा आणि कुटिलतेचा अभाव</p>
+  <div class="word-usage">
+    <div class="deva">सत्यं परमं तप इति श्रुतिः।</div>
+    <div class="usage-iast">satyaṃ paramaṃ tapa iti śrutiḥ.</div>
+    <div class="usage-meaning lang-en">&#x27;Truth is the highest austerity,&#x27; says the śruti.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;सत्य हेच परम तप आहे,&#x27; असे श्रुती म्हणते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आयतन</span>
+    <span class="word-iast">āyatana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun, nominative singular (from ā + √yat)</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, प्रथमा एकवचन (ā पासून + √yat)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आयतनम्</span><span class="bl-mr lang-mr">या श्लोकात: आयतनम्</span></div>
+  <p class="word-meaning lang-en">abode, dwelling place, resting place; that in which something abides</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आयतन, निवासस्थान, आश्रयस्थान; ज्यात काही वास करते ते</p>
+  <div class="word-usage">
+    <div class="deva">सत्यमायतनं विद्यायाः प्रोच्यते।</div>
+    <div class="usage-iast">satyam āyatanaṃ vidyāyāḥ procyate.</div>
+    <div class="usage-meaning lang-en">Truth is declared to be the abode of knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य हे विद्येचे आयतन म्हटले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्त्वशुद्धि</span>
+    <span class="word-iast">sattvaśuddhi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">feminine noun, nominative singular (compound: sattva + śuddhi)</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम, प्रथमा एकवचन (समास: sattva + śuddhi)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सत्त्व-शुद्धि</span><span class="bl-mr lang-mr">या श्लोकात: सत्त्व-शुद्धि</span></div>
+  <p class="word-meaning lang-en">purity of the mind-heart; the cleansing of the inner instrument through discipline</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्त्वशुद्धी; शिस्तीने अंतःकरणाची झालेली निर्मळता</p>
+  <div class="word-usage">
+    <div class="deva">सत्त्वशुद्ध्या विना तत्त्वज्ञानं नोदेति।</div>
+    <div class="usage-iast">sattvaśuddhyā vinā tattvajñānaṃ nodeti.</div>
+    <div class="usage-meaning lang-en">Without purity of mind, the knowledge of truth does not arise.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्त्वशुद्धीशिवाय तत्त्वज्ञान उदय पावत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमायिता</span>
+    <span class="word-iast">amāyitā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">feminine noun, nominative singular (a + māyā + tā)</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम, प्रथमा एकवचन ( + māyā + tā)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अमायिता</span><span class="bl-mr lang-mr">या श्लोकात: अमायिता</span></div>
+  <p class="word-meaning lang-en">freedom from deceit, guilelessness, sincerity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मायावीपणाचा अभाव, निष्कपटता, सरलता</p>
+  <div class="word-usage">
+    <div class="deva">अमायिता साधूनां लक्षणं परमम्।</div>
+    <div class="usage-iast">amāyitā sādhūnāṃ lakṣaṇaṃ paramam.</div>
+    <div class="usage-meaning lang-en">Guilelessness is the supreme mark of the good.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निष्कपटता हे सज्जनांचे परम लक्षण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अकौटिल्य</span>
+    <span class="word-iast">akauṭilya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun, nominative singular (a + kauṭilya)</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, प्रथमा एकवचन ( + kauṭilya)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अकौटिल्यम्</span><span class="bl-mr lang-mr">या श्लोकात: अकौटिल्यम्</span></div>
+  <p class="word-meaning lang-en">absence of crookedness; straightforwardness in speech, mind, and body</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुटिलतेचा अभाव; वाणी, मन आणि शरीर यांतील सरलता</p>
+  <div class="word-usage">
+    <div class="deva">अकौटिल्येन वाक्यं सत्यं भवति।</div>
+    <div class="usage-iast">akauṭilyena vākyaṃ satyaṃ bhavati.</div>
+    <div class="usage-meaning lang-en">Through straightforwardness, speech becomes true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सरलतेने वाणी सत्य होते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Mantra 4.8 answers the seeker&#x27;s unspoken fear after 4.7&#x27;s great assurance: if the teaching is complete, is there nothing for me to do? Śaṅkara&#x27;s answer is beautifully balanced — doing does not complete knowledge, but the doer must be prepared. Tapas gathers the scattered energies, dama tames their wildness, karma purifies through selfless offering, and the Vedas preserve the whole edifice. Yet above them all stands satya: truthfulness as the very dwelling of wisdom. A crooked mind cannot hold a straight teaching. The mind must first become as honest as the truth it seeks.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>4.7 च्या महान आश्वासनानंतर साधकाच्या न बोललेल्या भीतीचे उत्तर 4.8 देतो: शिकवण पूर्ण असेल तर माझ्यासाठी करायला काहीच नाही का? शंकरांचे उत्तर सुंदर संतुलित आहे — करणे ज्ञान पूर्ण करीत नाही, पण करणारा तयार असला पाहिजे. तप विखुरलेल्या शक्ती एकत्र आणते, दम त्यांच्या रानटीपणाला मऊ करते, कर्म निःस्वार्थ अर्पणाने शुद्ध करते, आणि वेद संपूर्ण इमारत जपतात. पण या सर्वांवर उभे आहे सत्य: ज्ञानाचे निवासस्थान म्हणून सत्यवचनीपणा. कुटिल मन सरळ शिकवण धरू शकत नाही. जे सत्य शोधायचे आहे तितकेच मन प्रथम प्रामाणिक झाले पाहिजे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">On tapas, dama, karma as pratiṣṭhā</span><span class="bl-mr lang-mr">ओन तपस, दम, कर्म अस प्रतिष्ठा</span></div><div class="lang-en"><div class="trans-label">English</div><p>Notice what Śaṅkara does not call these: neither aṅga (limb) of knowledge nor sahakārin (co-worker). They are pratiṣṭhā — the feet, the ground on which the teaching stands. Feet do not see the road; the eye does. But without feet the seer goes nowhere. This single image reconciles 4.7&#x27;s fierce &#x27;knowledge needs no assistant&#x27; with 4.8&#x27;s earnest list of disciplines: preparation is not partnership. The disciplines belong to the adhikārin, not to the vidyā.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकर यांना काय म्हणत नाहीत ते लक्षात घ्या: ज्ञानाचे अंग नाही, किंवा सहकारीही नाही. ते प्रतिष्ठा आहेत — पाय, ज्या जमिनीवर शिकवण उभी राहते. पायांना रस्ता दिसत नाही; डोळ्यांना दिसतो. पण पायांशिवाय पाहणारा कुठेच जात नाही. ही एकच प्रतिमा 4.7 च्या तीव्र &#x27;ज्ञानाला साहाय्यक नको&#x27; आणि 4.8 च्या निष्ठावान शिस्तयादी यांचा मेळ घालते: तयारी म्हणजे भागीदारी नव्हे. शिस्ती अधिकारी (साधक) याच्या आहेत, विद्येच्या नव्हेत.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">On Indra and Virocana</span><span class="bl-mr lang-mr">इंद्र आणि विरोचन याविषयी</span></div><div class="lang-en"><div class="trans-label">English</div><p>The warning about amṛdita-kalmaṣa — the unworn-away stain — reaches back to Chāndogya 8, where Indra and Virocana heard the same teaching from Prajāpati and left with opposite conclusions. Same words, same teacher, opposite fruit. Śaṅkara&#x27;s point is sobering: the defect was not in the teaching but in the vessel. Virocana&#x27;s haste made the Self into the body; Indra&#x27;s patience let the teaching work through thirty-two years of return visits. Purity of mind is not moral decoration — it is the ear by which truth is heard.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अमृदित-कल्मष — धुऊन न गेलेला मळ — याविषयीची चेतावणी छान्दोग्य 8 कडे परत नेते, जिथे इंद्र आणि विरोचन यांनी प्रजापतीकडून तीच शिकवण ऐकली आणि विरुद्ध निष्कर्ष घेऊन निघाले. तीच वचने, तेच गुरू, विरुद्ध फळ. शंकरांचा मुद्दा गंभीर आहे: दोष शिकवणीत नव्हता तर पात्रात होता. विरोचनाच्या घाईने आत्म्याला शरीर बनवले; इंद्राच्या धीराने बत्तीस वर्षे परत येऊन शिकवणीला काम करू दिले. मनाची शुद्धता ही नैतिक सजावट नाही — तर सत्य ऐकणारा कान आहे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">On satya as āyatana</span><span class="bl-mr lang-mr">ओन सत्य अस आयतन</span></div><div class="lang-en"><div class="trans-label">English</div><p>Why is truth mentioned twice — once among the foundations, once as the abode? Śaṅkara reads the repetition as elevation: truth is not merely one discipline among others but the very dwelling in which the teaching lives. His definition is disarmingly practical — amāyitā, akauṭilya: no deceit, no crookedness in speech, mind, and body. The Upaniṣad will not lodge in a divided house. And the Viṣṇu-smṛti&#x27;s scale — truth outweighing a thousand horse-sacrifices — quietly dethrones ritual grandeur in favour of the simple, severe virtue of being true.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सत्याचा उल्लेख दोनदा का — एकदा पायांमध्ये, एकदा आयतन म्हणून? शंकर पुनरुक्ती ही उन्नती म्हणून वाचतात: सत्य ही इतर शिस्तींतील केवळ एक शिस्त नाही तर शिकवण वास करते तेच निवासस्थान आहे. त्यांची व्याख्या आश्चर्यकारक व्यावहारिक आहे — अमायिता, अकौटिल्य: वाणी, मन आणि शरीर यांत मायावीपणा नाही, कुटिलता नाही. उपनिषद् दुभंगलेल्या घरात वास करणार नाही. आणि विष्णुस्मृतीचे तराजू — हजार अश्वमेधांपेक्षा सत्य जड — हे यज्ञाच्या वैभवाला उतरवून सरळ, कठोर सत्यनिष्ठा या गुणाला मुकुट घालते.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Swami Nikhilananda</span><span class="bl-mr lang-mr">स्वामी निखिलानंद</span></div><div class="lang-en"><div class="trans-label">English</div><p>Nikhilananda presents tapas, dama and karma as the moral and disciplined foundation without which the highest teaching cannot stand. Austerity gathers the energies of body and mind, self-control restrains the outgoing senses, and disinterested action purifies the motive for seeking. The Vedas with all their aṅgas are the limbs that support this life of learning, and truth — satya — is its very dwelling-place, the atmosphere the student must inhabit. He stresses the order implied: these do not produce Brahman-knowledge as a result, but they prepare a mind transparent enough for knowledge, already imparted, to be recognised as one&#x27;s own Self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>निखिलानंद तप, दम आणि कर्म हे नैतिक आणि शिस्तबद्ध पाया म्हणून मांडतात, ज्याशिवाय सर्वोच्च शिकवण उभी राहू शकत नाही. तप शरीर आणि मन यांच्या शक्ती एकत्र आणते, दम बाहेर धावणाऱ्या इंद्रियांना आवरतो, आणि निष्काम कर्म शोधामागील हेतू शुद्ध करते. सर्व अंगांसह वेद हे या अध्ययन-जीवनाला आधार देणारे अवयव आहेत, आणि सत्य — सत्यम् — हेच त्याचे निवासस्थान, विद्यार्थ्याने राहावे असे वातावरण. ते सूचित क्रमावर भर देतात: हे ज्ञान परिणाम म्हणून निर्माण करत नाहीत, तर आधीच दिलेले ज्ञान आपला स्वतःचा आत्मा म्हणून ओळखता येईल इतके पारदर्शक मन तयार करतात.</p></div></div>
+
+
+<div class="pagenav"><a href="verse-32.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 4.7</span><span class="bl-mr lang-mr">मंत्र 4.7</span></div></a><a class="next" href="verse-34.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 4.9</span><span class="bl-mr lang-mr">मंत्र 4.9</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kena Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">केन उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kena-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

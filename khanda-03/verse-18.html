@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kena 3.5 — The Yakṣa Parable — The Gods Humbled: “तस्मिंस्त्वयि किं वीर्यमिति । अपीदं सर्वं दहेयं यदिदं पृथिव्यामिति ॥ ३.५॥” — English and Marathi translation, word-by-word analysis and commentary. Kena Upaniṣad Study.">
+<title>Kena 3.5 — The Yakṣa Parable — The Gods Humbled</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kena Upaniṣad Study</span><span class="bl-mr lang-mr">केन उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kena</span><span class="bl-mr lang-mr">केन</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">The Yakṣa Parable — The Gods Humbled</span><span class="bl-mr lang-mr">यक्षाची कथा — देवांचा गर्वहरण</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 3.5</span><span class="bl-mr lang-mr">मंत्र 3.5</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 3.5</span><span class="bl-mr lang-mr">मंत्र 3.5</span></h1>
+<p class="meta"><span class="bl-en lang-en">Khaṇḍa 3: The Yakṣa Parable — The Gods Humbled · यक्षोपाख्यानम् · Mantra 18 of 34</span><span class="bl-mr lang-mr">खण्ड 3: यक्षाची कथा — देवांचा गर्वहरण · यक्षोपाख्यानम् · मंत्र 18 / 34</span></p>
+<p class="chandas"><span class="bl-en lang-en">Form · gadya (prose) · Prose (gadya) — Brāhmaṇa-style dialogue</span><span class="bl-mr lang-mr">रूप · गद्य — ब्राह्मण-शैलीतील संवाद</span></p>
+<div class="speaker"><span class="deva">यक्षः / अग्निः</span> <span class="bl-en lang-en">· the yakṣa (questioning) and Agni (boasting)</span><span class="bl-mr lang-mr">· यक्ष (प्रश्न विचारणारा) आणि अग्नी (बढाई मारणारा)</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">तस्मिंस्त्वयि किं वीर्यमिति । अपीदं सर्वं दहेयं यदिदं पृथिव्यामिति ॥ ३.५॥</div>
+  <div class="verse-iast">tasmiṃs tvayi kiṃ vīryam iti | apīdaṃ sarvaṃ daheyam yad idaṃ pṛthivyām iti || 3.5||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">तस्मिन्-त्वयि किं-वीर्यम् इति । अपि-इदम् सर्वम् दहेयम् यद्-इदम् पृथिव्याम् इति</div><div class="vig-iast">tasmin-tvayi kiṃ-vīryam iti | api-idam sarvam daheyam yad-idam pṛthivyām iti</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">(ब्रह्म) तस्मिन् त्वयि किम् वीर्यम् इति (अवोचत्) । (अग्निः) अपि इदम् सर्वम् दहेयम् यत् इदम् पृथिव्याम् इति (अब्रवीत्) ॥</div><div class="vig-iast">(brahma) tasmin tvayi kim vīryam iti (avocat) | (agniḥ) api idam sarvam daheyam yat idam pṛthivyām iti (abravīt) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The Yakṣa asked: &quot;What power lies in thee — in one so famed as thee?&quot; Agni answered: &quot;I could burn down all this — whatever there is here upon the earth.&quot;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>यक्षाने विचारले: &quot;इतके प्रसिद्ध गुण व नाव असणाऱ्या तुझ्यात काय वीर्य आहे, काय सामर्थ्य आहे?&quot; अग्नी म्हणाला: &quot;मी हे सर्व जाळू शकेन — जे काही या पृथ्वीवर आहे ते सर्व.&quot;</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Padabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>एवमुक्तवन्तं ब्रह्म अवोचत् तस्मिन् एवं प्रसिद्ध-गुण-नामवति त्वयि किं वीर्यं सामर्थ्यं इति । सोऽब्रवीत् इदं जगत् सर्वं दहेयं भस्मी-कुर्यां यदिदं स्थावरादि पृथिव्यामिति । पृथिव्यामित्युपलक्षणार्थम्, यतोऽन्तरिक्षस्थमपि दह्यत एवाग्निना ॥ ३.५॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>To Agni, who had spoken thus, Brahman said: &quot;What is your vīrya — your power — O you who bear such famed qualities and name?&quot; He replied: &quot;I could burn this entire world — I could reduce to ashes all of it, from the immovable things onward, whatever exists here upon the earth.&quot; The phrase &quot;upon the earth&quot; is used in an indicative sense (upalakṣaṇa); for Agni burns even what stands in mid-air.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>असे बोलणाऱ्या अग्नीला ब्रह्म म्हणाले: &quot;इतके प्रसिद्ध गुण व नाव धारण करणाऱ्या तुझ्यात काय वीर्य आहे, काय सामर्थ्य आहे?&quot; तो म्हणाला: &quot;मी हे सर्व जग जाळू शकेन — भस्म करेन — या पृथ्वीवर जे स्थावरादिक आहे ते सर्व.&quot; &quot;पृथ्वीवर&quot; हा शब्द उपलक्षणार्थ वापरला आहे; कारण अग्नी अंतरिक्षातीलही जाळतोच.</p></div></div>
+</div>
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Vākyabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>तद्विज्ञानायाग्निमब्रुवन् । तृणनिधानेऽयमभिप्रायः - अत्यन्त-सम्भावितयोरग्नि-मारुतयोः तृण-दहनादानाशक्त्या आत्म-सम्भावना शातिता भवेदिति ॥ ३-१०॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>So that he might come to know That, they addressed Agni. The intention behind placing the straw (before them) is this: through the inability of Agni and Māruta — the two who were held in the very highest esteem — to burn and carry away even a blade of grass, their self-esteem would be humbled.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>त्याला ते (ब्रह्म) कळावे म्हणून त्यांनी अग्नीशी संवाद केला. त्यांच्यापुढे तृण ठेवण्यामागचा हेतू हा आहे: अतिशय सन्मानित अशा अग्नी आणि मारुत (वायू) या दोघांनाही तृण जाळता किंवा उडवता आले नाही, तर त्यांचा आत्माभिमान नष्ट होईल.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वीर्य</span>
+    <span class="word-iast">vīrya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun, nominative singular (from √vīr, 'to be heroic, valiant')</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, प्रथमा एकवचन (√vīr, 'वीर, पराक्रमी असणे' पासून)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वीर्यम्</span><span class="bl-mr lang-mr">या श्लोकात: वीर्यम्</span></div>
+  <p class="word-meaning lang-en">power, valour, heroic energy</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वीर्य, पराक्रम, सामर्थ्य</p>
+  <div class="word-usage">
+    <div class="deva">वीर्येणैव यशो लभते न धनमात्रेण।</div>
+    <div class="usage-iast">vīryeṇaiva yaśo labhate na dhanamātreṇa.</div>
+    <div class="usage-meaning lang-en">It is by valour alone that one wins glory, not by wealth alone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पराक्रमानेच यश मिळते, केवळ धनाने नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्मिन्</span>
+    <span class="word-iast">tasmin</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">demonstrative pronoun, masculine/neuter, locative singular (from tad)</span><span class="bl-mr lang-mr">दर्शक सर्वनाम, पुल्लिंगी/नपुंसकलिंगी, सप्तमी एकवचन (tad पासून)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तस्मिन्</span><span class="bl-mr lang-mr">या श्लोकात: तस्मिन्</span></div>
+  <p class="word-meaning lang-en">in such (a one); in him</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अशा (पुरुषा)त; त्याच्यात</p>
+  <div class="word-usage">
+    <div class="deva">तस्मिन् गुरौ सर्वं ज्ञानं प्रतिष्ठितम्।</div>
+    <div class="usage-iast">tasmin gurau sarvaṃ jñānaṃ pratiṣṭhitam.</div>
+    <div class="usage-meaning lang-en">In such a teacher, all knowledge is firmly established.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अशा गुरूत सर्व ज्ञान दृढपणे प्रतिष्ठित असते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle</span><span class="bl-mr lang-mr">अव्यय निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अपि</span><span class="bl-mr lang-mr">या श्लोकात: अपि</span></div>
+  <p class="word-meaning lang-en">even, also, too</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुद्धा, देखील, पण</p>
+  <div class="word-usage">
+    <div class="deva">अल्पमपि दानं महत्फलं ददाति।</div>
+    <div class="usage-iast">alpam api dānaṃ mahat phalaṃ dadāti.</div>
+    <div class="usage-meaning lang-en">Even a small gift yields great fruit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अल्प दानही महत्फल देते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दहेयम्</span>
+    <span class="word-iast">daheyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">optative (vidhi-liṅ), first person singular, active (from √dah, class 1, &#x27;to burn&#x27;)</span><span class="bl-mr lang-mr">विध्यर्थ (vidhi-liṅ), प्रथम पुरुष एकवचन, कर्तरि (√dah पासून, वर्ग 1, 'जळणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दहेयम्</span><span class="bl-mr lang-mr">या श्लोकात: दहेयम्</span></div>
+  <p class="word-meaning lang-en">I could burn, I would burn</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी जाळू शकेन, मी जाळीन</p>
+  <div class="word-usage">
+    <div class="deva">शुष्कं काष्ठं दहेयं वह्निना क्षणात्।</div>
+    <div class="usage-iast">śuṣkaṃ kāṣṭhaṃ daheyam vahninā kṣaṇāt.</div>
+    <div class="usage-meaning lang-en">I could burn dry wood with fire in a moment.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी सुकलेले लाकूड अग्नीने क्षणात जाळू शकेन.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पृथिवी</span>
+    <span class="word-iast">pṛthivī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">feminine noun, locative singular</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम, सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पृथिव्याम्</span><span class="bl-mr lang-mr">या श्लोकात: पृथिव्याम्</span></div>
+  <p class="word-meaning lang-en">the earth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पृथ्वी</p>
+  <div class="word-usage">
+    <div class="deva">पृथिव्यां सर्वाणि भूतानि वसन्ति।</div>
+    <div class="usage-iast">pṛthivyāṃ sarvāṇi bhūtāni vasanti.</div>
+    <div class="usage-meaning lang-en">All beings dwell upon the earth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व प्राणी पृथ्वीवर राहतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थावर</span>
+    <span class="word-iast">sthāvara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, neuter plural (from √sthā, &#x27;to stand&#x27;)</span><span class="bl-mr lang-mr">विशेषण, नपुंसकलिंगी अनेकवचन (√sthā पासून, 'उभे राहणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्थावरादि</span><span class="bl-mr lang-mr">या श्लोकात: स्थावरादि</span></div>
+  <p class="word-meaning lang-en">immovable, stationary (plants, mountains)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थावर, हालचाल न करणारे (वनस्पती, पर्वत)</p>
+  <div class="word-usage">
+    <div class="deva">स्थावरं जङ्गमं च जगदिदं सर्वम्।</div>
+    <div class="usage-iast">sthāvaraṃ jaṅgamaṃ ca jagad idaṃ sarvam.</div>
+    <div class="usage-meaning lang-en">This whole world consists of the immovable and the moving.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे सर्व जग स्थावर आणि जंगम यांचे बनले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सामर्थ्य</span>
+    <span class="word-iast">sāmarthya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun, nominative singular (from samartha, 'capable')</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, प्रथमा एकवचन (samartha, 'समर्थ' पासून)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सामर्थ्यम्</span><span class="bl-mr lang-mr">या श्लोकात: सामर्थ्यम्</span></div>
+  <p class="word-meaning lang-en">capability, competence, power</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सामर्थ्य, क्षमता, योग्यता</p>
+  <div class="word-usage">
+    <div class="deva">सामर्थ्यं विना वाक्यं व्यर्थं भवति।</div>
+    <div class="usage-iast">sāmarthyaṃ vinā vākyaṃ vyarthaṃ bhavati.</div>
+    <div class="usage-meaning lang-en">Without capability, speech becomes futile.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सामर्थ्याविना बोलणे व्यर्थ ठरते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रसिद्ध</span>
+    <span class="word-iast">prasiddha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle used as adjective (from pra-√sidh, &#x27;to become known&#x27;)</span><span class="bl-mr lang-mr">भूतकालवाचक कर्मणि कृदंत वापरलेले म्हणून विशेषण (pra-√sidh पासून, 'होणे ज्ञात')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: प्रसिद्ध-गुण-नामवति</span><span class="bl-mr lang-mr">या श्लोकात: प्रसिद्ध-गुण-नामवति</span></div>
+  <p class="word-meaning lang-en">famed, celebrated, well-known</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रसिद्ध, विख्यात, सुप्रसिद्ध</p>
+  <div class="word-usage">
+    <div class="deva">स प्रसिद्धः कविः सर्वत्र पूज्यते।</div>
+    <div class="usage-iast">sa prasiddhaḥ kaviḥ sarvatra pūjyate.</div>
+    <div class="usage-meaning lang-en">That celebrated poet is honoured everywhere.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो प्रसिद्ध कवी सर्वत्र पूजला जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपलक्षण</span>
+    <span class="word-iast">upalakṣaṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun (from upa-√lakṣ, 'to indicate')</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम (upa-√lakṣ, 'सूचित करणे' पासून)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: उपलक्षणार्थम्</span><span class="bl-mr lang-mr">या श्लोकात: उपलक्षणार्थम्</span></div>
+  <p class="word-meaning lang-en">an indicative or implicative expression (standing for something wider)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपलक्षण, व्यापक अर्थ सुचवणारा शब्दप्रयोग</p>
+  <div class="word-usage">
+    <div class="deva">गङ्गायां घोष इत्यत्र गङ्गा तीरस्योपलक्षणम्।</div>
+    <div class="usage-iast">gaṅgāyāṃ ghoṣa ity atra gaṅgā tīrasyopalakṣaṇam.</div>
+    <div class="usage-meaning lang-en">In &#x27;a hamlet on the Gaṅgā&#x27;, the Gaṅgā is an indication of its bank.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;गंगेत वाडा&#x27; येथे गंगा ही तिच्या तीराचे उपलक्षण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भस्म</span>
+    <span class="word-iast">bhasma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भस्मी-कुर्याम्</span><span class="bl-mr lang-mr">या श्लोकात: भस्मी-कुर्याम्</span></div>
+  <p class="word-meaning lang-en">ashes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भस्म, राख</p>
+  <div class="word-usage">
+    <div class="deva">यज्ञशेषं भस्म पवित्रं मन्यते।</div>
+    <div class="usage-iast">yajñaśeṣaṃ bhasma pavitraṃ manyate.</div>
+    <div class="usage-meaning lang-en">The ash left from the sacrifice is deemed sacred.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञातून उरलेले भस्म पवित्र मानले जाते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Yakṣa does not argue with Agni&#x27;s claim; it simply asks him to state it plainly: &quot;What power is in thee?&quot; Notice the trap — the question is personal. Agni answers by pointing to a cosmic function, burning, as though the function were his own self. This is the very shape of ego: it takes what flows through it as what it is. Agni genuinely burns — the power is real — but the ownership is false. Śaṅkara&#x27;s remark on &quot;upon the earth&quot; shows his fairness even here: he will not defeat Agni on a technicality. The test that follows will be honest — the straw will meet the real fire, and the fire will fail.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>यक्ष अग्नीच्या दाव्याशी वाद घालत नाही; तो फक्त त्याला तो स्पष्टपणे सांगायला सांगतो: &quot;तुझ्यात काय सामर्थ्य आहे?&quot; प्रश्न व्यक्तिगत आहे — हीच त्याची पकड आहे. अग्नी जाळणे या वैश्विक कार्याकडे बोट दाखवतो, जणू ते कार्य त्याचेच स्वत्व आहे. अहंकाराचे हेच स्वरूप आहे: जे त्यातून वाहते ते तेच आहे असे तो मानतो. अग्नी खरोखर जाळतो — सामर्थ्य खरे आहे — पण मालकी खोटी आहे. &quot;पृथ्वीवर&quot; यावरील शंकरांचे विवेचन त्यांची येथेही निष्पक्षता दाखवते: ते अग्नीला तांत्रिक मुद्द्यावर हरवणार नाहीत. पुढील परीक्षा प्रामाणिक असेल — तृण खऱ्या अग्नीला भेटेल, आणि अग्नी अपयशी ठरेल.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">On the Yakṣa's question as a mirror</span><span class="bl-mr lang-mr">यक्षाचा प्रश्न आरसा म्हणून</span></div><div class="lang-en"><div class="trans-label">English</div><p>The Yakṣa asks for no proof and offers no counter-claim; it simply invites Agni to speak his pride aloud. There is a pedagogy in this restraint. Had Brahman refuted him, Agni could have argued back; by asking &quot;what power is in thee?&quot; Brahman makes the ego the author of its own indictment. When the straw later refuses to burn, it is Agni&#x27;s own boast — not another&#x27;s accusation — that stands exposed. Self-knowledge begins when our claims are stated clearly enough to be tested.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>यक्ष पुरावा मागत नाही आणि प्रतिदावाही करत नाही; तो फक्त अग्नीला त्याचा अभिमान मोठ्याने सांगायला आमंत्रित करतो. या संयमात एक अध्यापनपद्धती आहे. ब्रह्माने खंडन केले असते तर अग्नीने प्रत्युत्तर दिले असते; &quot;तुझ्यात काय सामर्थ्य आहे?&quot; असे विचारून ब्रह्म अहंकारालाच त्याच्या स्वतःच्या आरोपपत्राचा लेखक बनवते. नंतर तृण जाळण्यास नकार देते तेव्हा दुसऱ्याचा आरोप नव्हे, तर अग्नीचाच दावा उघडा पडतो. आपले दावे इतके स्पष्टपणे मांडले जातात की त्यांची परीक्षा घेता येते, तेव्हा आत्मज्ञान सुरू होते.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">On upalakṣaṇa — Śaṅkara's fairness</span><span class="bl-mr lang-mr">उपलक्षणाविषयी — शंकरांचा न्याय्यपणा</span></div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara pauses to note that &quot;upon the earth&quot; is only upalakṣaṇa, an indicative phrase, since fire burns what is in the sky as well. Why does the commentator bother? Because a cheap victory would spoil the lesson. If the straw were placed in mid-air, Agni might later plead that his boast covered only the earth. Śaṅkara closes that escape in advance: the boast was total, and the failure will be total. Truth, even in defeating pride, refuses to cheat.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकर थांबून नोंदवतात की &quot;पृथ्वीवर&quot; हे केवळ उपलक्षण आहे, कारण अग्नी आकाशातीलही जाळतो. भाष्यकार ही खटपट का करतो? कारण स्वस्त विजय धडाच बिघडवेल. तृण हवेत ठेवले असते तर अग्नी नंतर &quot;माझा दावा फक्त पृथ्वीपुरता होता&quot; असे म्हणू शकला असता. शंकर ती पळवाट आधीच बंद करतात: दावा संपूर्ण होता, आणि अपयशही संपूर्ण असेल. अभिमानाचा पराभव करतानाही सत्य फसवणूक करण्यास नकार देते.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">On borrowed power</span><span class="bl-mr lang-mr">उसनवारीच्या शक्तीविषयी</span></div><div class="lang-en"><div class="trans-label">English</div><p>Agni&#x27;s error is not that he overestimates fire — fire does burn worlds — but that he says &quot;I could burn&quot; of a power that is lent to him moment by moment. Every deva in this khaṇḍa makes the same mistake in turn: mistaking the instrument for the agent, the channel for the source. The Upaniṣad&#x27;s diagnosis of spiritual pride is precise: it is not ambition that must be cured, but misattribution. The power was never Agni&#x27;s to boast of; it was Brahman&#x27;s to withdraw.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अग्नीची चूक ही नाही की तो अग्नीचे सामर्थ्य अतिरंजित करतो — अग्नी खरोखर जगे जाळतो — तर ती ही की क्षणोक्षणी त्याला उसने दिलेल्या सामर्थ्याबद्दल तो &quot;मी जाळू शकेन&quot; म्हणतो. या खंडातील प्रत्येक देव तीच चूक करतो: साधनाला कर्ता समजणे, वाहिनीला स्रोत समजणे. आध्यात्मिक अभिमानाचे उपनिषदाचे निदान अचूक आहे: बरे करायची आहे महत्त्वाकांक्षा नव्हे, तर चुकीचे आरोपण. ते सामर्थ्य अग्नीचे कधीच नव्हते ज्याचा त्याने गर्व करावा; ते ब्रह्माचे होते, जे ते मागे घेऊ शकते.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Swami Paramarthananda</span><span class="bl-mr lang-mr">स्वामी परमार्थानंद</span></div><div class="lang-en"><div class="trans-label">English</div><p>Paramarthananda reads Agni&#x27;s boast as a textbook case of mistaking a borrowed capacity for an intrinsic one. Fire&#x27;s power to burn is real, but it is not Agni&#x27;s private property; it belongs to the order sustained by Brahman, and Agni functions only as its instrument. The yakṣa&#x27;s question — &#x27;What power is in you?&#x27; — is therefore diagnostic rather than hostile: it invites Agni to state his assumption aloud so that the coming test can examine it. His answer, that he could burn everything on earth, is factually impressive and spiritually false in a single breath, because the &#x27;I&#x27; in it claims ownership of what is only lent. Paramarthananda applies the same analysis to the student: intelligence, memory and speech are all received powers, and maturity begins when their possessor stops signing his name to them.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>परमार्थानंद अग्नीच्या गर्वाकडे पाहतात ते उसने घेतलेली क्षमता स्वतःची मानण्याचे पाठ्यपुस्तकी उदाहरण म्हणून. अग्नीची जाळण्याची शक्ती खरी आहे, पण ती त्याची खाजगी मालमत्ता नाही; ती ब्रह्माने धारण केलेल्या व्यवस्थेची आहे, आणि अग्नी केवळ तिचे साधन म्हणून कार्य करतो. म्हणून यक्षाचा प्रश्न — &#x27;तुझ्यात काय सामर्थ्य आहे?&#x27; — विरोधी नसून निदानात्मक आहे: अग्नीने आपली धारणा मोठ्याने मांडावी, म्हणजे पुढील परीक्षा तिची तपासणी करू शकेल. पृथ्वीवरील सर्व काही जाळू शकेन, हे त्याचे उत्तर वस्तुतः प्रभावी आणि आध्यात्मिकदृष्ट्या एकाच श्वासात खोटे आहे, कारण त्यातील &#x27;मी&#x27; उसने दिलेल्या गोष्टीवर मालकी हक्क सांगतो. परमार्थानंद हाच विश्लेषण विद्यार्थ्यालाही लावतात: बुद्धी, स्मरण आणि वाणी या सर्व प्राप्त शक्ती आहेत, आणि त्यांचा धारक त्यांवर आपले नाव लिहिणे थांबवतो तेव्हाच परिपक्वता सुरू होते.</p></div></div>
+
+
+<div class="pagenav"><a href="verse-17.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 3.4</span><span class="bl-mr lang-mr">मंत्र 3.4</span></div></a><a class="next" href="verse-19.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 3.6</span><span class="bl-mr lang-mr">मंत्र 3.6</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kena Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">केन उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kena-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
